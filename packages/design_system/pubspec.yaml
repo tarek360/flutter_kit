@@ -1,21 +1,21 @@
 name: design_system
 description: App resources.
-version: 0.0.11
+version: 0.0.12
 
 environment:
-  sdk: '>=3.7.0 <4.0.0'
+  sdk: '>=3.12.0 <4.0.0'
   flutter: '>=3.3.0'
 
 dependencies:
   flutter:
     sdk: flutter
 
-  flutter_svg: ^2.2.3
+  flutter_svg: ^2.5.1
   cached_network_image: ^3.4.1
   responsive_framework: ^1.5.1
-  rive: ^0.14.1
+  rive: ^0.14.11
 
-  flutter_cache_manager: ^3.4.1
+  flutter_cache_manager: ^3.6.0
 
 dev_dependencies:
   flutter_test:
@@ -24,6 +24,6 @@ dev_dependencies:
   global_lints:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/global_lints
 flutter:

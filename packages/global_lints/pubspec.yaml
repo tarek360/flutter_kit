@@ -1,11 +1,11 @@
 name: global_lints
 description: Global lints for both apps and all local packages.
-version: 0.0.11
+version: 0.0.12
 publish_to: none
 
 environment:
-  sdk: '>=3.7.0 <4.0.0'
+  sdk: '>=3.12.0 <4.0.0'
 
 dependencies:
-  lint: ^2.8.0
+  lint: ^2.14.0
   flutter_lints: ^6.0.0

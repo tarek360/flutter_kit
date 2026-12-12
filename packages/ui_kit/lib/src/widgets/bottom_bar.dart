@@ -29,10 +29,9 @@ class BottomBar extends StatelessWidget {
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 0.18),
         child: Row(
-          mainAxisAlignment:
-              isMobile(context)
-                  ? MainAxisAlignment.spaceAround
-                  : MainAxisAlignment.start,
+          mainAxisAlignment: isMobile(context)
+              ? MainAxisAlignment.spaceAround
+              : MainAxisAlignment.start,
           children: items,
         ),
       ),
@@ -120,19 +119,19 @@ class _NotificationBadge extends StatelessWidget {
     return number == 0
         ? const SizedBox.shrink()
         : Container(
-          padding: const EdgeInsets.symmetric(vertical: 1, horizontal: 6),
-          decoration: BoxDecoration(
-            color: FrogTheme.of(context).colors.brand,
-            borderRadius: BorderRadius.circular(40),
-          ),
-          constraints: const BoxConstraints(minWidth: 12, minHeight: 12),
-          child: Text(
-            '${number > _maxNumber ? '+$_maxNumber' : number}',
-            style: frogTheme.textStyles.bodySmall.copyWith(
-              color: FrogTheme.of(context).colors.neutral100,
+            padding: const EdgeInsets.symmetric(vertical: 1, horizontal: 6),
+            decoration: BoxDecoration(
+              color: FrogTheme.of(context).colors.brand,
+              borderRadius: BorderRadius.circular(40),
             ),
-            textAlign: TextAlign.center,
-          ),
-        );
+            constraints: const BoxConstraints(minWidth: 12, minHeight: 12),
+            child: Text(
+              '${number > _maxNumber ? '+$_maxNumber' : number}',
+              style: frogTheme.textStyles.bodySmall.copyWith(
+                color: FrogTheme.of(context).colors.neutral100,
+              ),
+              textAlign: TextAlign.center,
+            ),
+          );
   }
 }

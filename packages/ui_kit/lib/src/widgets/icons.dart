@@ -3,43 +3,86 @@ import 'package:flutter/widgets.dart';
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: constant_identifier_names
 @immutable
-class _ChatUIIconsData extends IconData {
-  const _ChatUIIconsData(super.codePoint, this.name)
-    : super(fontFamily: 'icons', fontPackage: 'ui_kit');
-
-  final String name;
-}
-
-@immutable
 class ChatUIIcons {
   const ChatUIIcons._();
 
-  static const arrow_line_left = _ChatUIIconsData(0xf101, 'arrow_line_left');
-  static const arrow_line_right = _ChatUIIconsData(0xf102, 'arrow_line_right');
-  static const backspace_regular = _ChatUIIconsData(
+  static const arrow_line_left = IconData(
+    0xf101,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const arrow_line_right = IconData(
+    0xf102,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const backspace_regular = IconData(
     0xf103,
-    'backspace_regular',
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
   );
-  static const briefcase_bold = _ChatUIIconsData(0xf104, 'briefcase_bold');
-  static const briefcase_outline = _ChatUIIconsData(
+  static const briefcase_bold = IconData(
+    0xf104,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const briefcase_outline = IconData(
     0xf105,
-    'briefcase_outline',
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
   );
-  static const check_regular = _ChatUIIconsData(0xf106, 'check_regular');
-  static const close_default = _ChatUIIconsData(0xf107, 'close_default');
-  static const gear_regular = _ChatUIIconsData(0xf108, 'gear_regular');
-  static const heart_bold = _ChatUIIconsData(0xf109, 'heart_bold');
-  static const heart_outline = _ChatUIIconsData(0xf10a, 'heart_outline');
-  static const home_bold = _ChatUIIconsData(0xf10b, 'home_bold');
-  static const home_outline = _ChatUIIconsData(0xf10c, 'home_outline');
-  static const paper_plane_tilt_regular = _ChatUIIconsData(
+  static const check_regular = IconData(
+    0xf106,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const close_default = IconData(
+    0xf107,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const gear_regular = IconData(
+    0xf108,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const heart_bold = IconData(
+    0xf109,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const heart_outline = IconData(
+    0xf10a,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const home_bold = IconData(
+    0xf10b,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const home_outline = IconData(
+    0xf10c,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const paper_plane_tilt_regular = IconData(
     0xf10d,
-    'paper_plane_tilt_regular',
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
   );
-  static const profile_bold = _ChatUIIconsData(0xf10e, 'profile_bold');
-  static const profile_outline = _ChatUIIconsData(0xf10f, 'profile_outline');
+  static const profile_bold = IconData(
+    0xf10e,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
+  static const profile_outline = IconData(
+    0xf10f,
+    fontFamily: 'icons',
+    fontPackage: 'ui_kit',
+  );
 
-  static const all = <String, _ChatUIIconsData>{
+  static const all = <String, IconData>{
     'arrow_line_left': arrow_line_left,
     'arrow_line_right': arrow_line_right,
     'backspace_regular': backspace_regular,

@@ -514,10 +514,9 @@ class _PressableBackground extends StatelessWidget {
           decoration: ShapeDecoration(
             color: color,
             shape: SmoothRectangleBorder(
-              side:
-                  isOutline == true
-                      ? BorderSide(color: color, width: 2.0)
-                      : BorderSide.none,
+              side: isOutline == true
+                  ? BorderSide(color: color, width: 2.0)
+                  : BorderSide.none,
               borderRadius: SmoothBorderRadius(
                 cornerRadius: cornerRadius,
                 cornerSmoothing: 0.6,

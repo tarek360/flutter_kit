@@ -44,7 +44,7 @@ abstract class NotificationService {
 
   static Future<void> initialize() async {
     _localNotifications.initialize(
-      const InitializationSettings(
+      settings: const InitializationSettings(
         android: AndroidInitializationSettings('ic_notification'),
         iOS: DarwinInitializationSettings(),
       ),
@@ -99,25 +99,23 @@ abstract class NotificationService {
       final channelId = android.channelId;
 
       _localNotifications.show(
-        notification.hashCode,
-        notification.title,
-        notification.body,
-        NotificationDetails(
+        id: notification.hashCode,
+        title: notification.title,
+        body: notification.body,
+        notificationDetails: NotificationDetails(
           android: AndroidNotificationDetails(
             channelId ?? _androidNotificationChannel.id,
             channelId ?? _androidNotificationChannel.name,
             icon: 'ic_notification',
-            styleInformation:
-                androidBitmap != null
-                    ? BigPictureStyleInformation(
-                      androidBitmap,
-                      hideExpandedLargeIcon: true,
-                    )
-                    : null,
-            sound:
-                sound != null && sound != 'default'
-                    ? RawResourceAndroidNotificationSound(sound.split(".")[0])
-                    : null,
+            styleInformation: androidBitmap != null
+                ? BigPictureStyleInformation(
+                    androidBitmap,
+                    hideExpandedLargeIcon: true,
+                  )
+                : null,
+            sound: sound != null && sound != 'default'
+                ? RawResourceAndroidNotificationSound(sound.split(".")[0])
+                : null,
           ),
         ),
         payload: jsonEncode(message.data),
@@ -165,9 +163,8 @@ abstract class NotificationService {
   }
 
   static void _onMessageOpenedApp(RemoteMessage message, WidgetRef ref) {
-    ref
-        .read(newNotificationOpenProvider.notifier)
-        .state = LougaRemoteNotification.fromMap(message.data);
+    ref.read(newNotificationOpenProvider.notifier).state =
+        LougaRemoteNotification.fromMap(message.data);
   }
 
   static Future<String> _base64encodedImage(String url) async {
@@ -177,7 +174,7 @@ abstract class NotificationService {
   static const _dailyNotificationID = 7341;
 
   static Future<void> cancelDailyNotification() {
-    return _localNotifications.cancel(_dailyNotificationID);
+    return _localNotifications.cancel(id: _dailyNotificationID);
   }
 
   static Future<void> scheduleDailyNotification({
@@ -195,11 +192,11 @@ abstract class NotificationService {
     );
 
     await _localNotifications.zonedSchedule(
-      _dailyNotificationID,
-      title,
-      body,
-      _nextTimeInstanceOf(hour),
-      notificationDetails,
+      id: _dailyNotificationID,
+      title: title,
+      body: body,
+      scheduledDate: _nextTimeInstanceOf(hour),
+      notificationDetails: notificationDetails,
       androidScheduleMode: AndroidScheduleMode.inexact,
       matchDateTimeComponents: DateTimeComponents.time,
     );

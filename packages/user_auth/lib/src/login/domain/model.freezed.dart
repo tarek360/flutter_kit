@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'model.dart';
@@ -9,762 +9,646 @@ part of 'model.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods',
-);
-
 /// @nodoc
 mixin _$LoginRequest {
-  String get pinID => throw _privateConstructorUsedError;
-  int get pinCode => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $LoginRequestCopyWith<LoginRequest> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get pinID; int get pinCode;
+/// Create a copy of LoginRequest
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$LoginRequestCopyWith<LoginRequest> get copyWith => _$LoginRequestCopyWithImpl<LoginRequest>(this as LoginRequest, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as LoginRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LoginRequest&&(identical(other.pinID, _this.pinID) || other.pinID == _this.pinID)&&(identical(other.pinCode, _this.pinCode) || other.pinCode == _this.pinCode));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as LoginRequest;
+  return Object.hash(runtimeType,_this.pinID,_this.pinCode);
+}
+
+@override
+String toString() {
+  final _this = this as LoginRequest;
+  return 'LoginRequest(pinID: ${_this.pinID}, pinCode: ${_this.pinCode})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $LoginRequestCopyWith<$Res> {
-  factory $LoginRequestCopyWith(
-    LoginRequest value,
-    $Res Function(LoginRequest) then,
-  ) = _$LoginRequestCopyWithImpl<$Res, LoginRequest>;
-  @useResult
-  $Res call({String pinID, int pinCode});
-}
+abstract mixin class $LoginRequestCopyWith<$Res>  {
+  factory $LoginRequestCopyWith(LoginRequest value, $Res Function(LoginRequest) _then) = _$LoginRequestCopyWithImpl;
+@useResult
+$Res call({
+ String pinID, int pinCode
+});
 
+
+
+
+}
 /// @nodoc
-class _$LoginRequestCopyWithImpl<$Res, $Val extends LoginRequest>
+class _$LoginRequestCopyWithImpl<$Res>
     implements $LoginRequestCopyWith<$Res> {
-  _$LoginRequestCopyWithImpl(this._value, this._then);
+  _$LoginRequestCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final LoginRequest _self;
+  final $Res Function(LoginRequest) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? pinID = null, Object? pinCode = null}) {
-    return _then(
-      _value.copyWith(
-            pinID:
-                null == pinID
-                    ? _value.pinID
-                    : pinID // ignore: cast_nullable_to_non_nullable
-                        as String,
-            pinCode:
-                null == pinCode
-                    ? _value.pinCode
-                    : pinCode // ignore: cast_nullable_to_non_nullable
-                        as int,
-          )
-          as $Val,
-    );
-  }
+/// Create a copy of LoginRequest
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? pinID = null,Object? pinCode = null,}) {
+  return _then(LoginRequest(
+pinID: null == pinID ? _self.pinID : pinID // ignore: cast_nullable_to_non_nullable
+as String,pinCode: null == pinCode ? _self.pinCode : pinCode // ignore: cast_nullable_to_non_nullable
+as int,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [LoginRequest].
+extension LoginRequestPatterns on LoginRequest {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _LoginRequest value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _LoginRequest() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _LoginRequest value)  $default,){
+final _that = this;
+switch (_that) {
+case _LoginRequest():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _LoginRequest value)?  $default,){
+final _that = this;
+switch (_that) {
+case _LoginRequest() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String pinID,  int pinCode)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _LoginRequest() when $default != null:
+return $default(_that.pinID,_that.pinCode);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String pinID,  int pinCode)  $default,) {final _that = this;
+switch (_that) {
+case _LoginRequest():
+return $default(_that.pinID,_that.pinCode);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String pinID,  int pinCode)?  $default,) {final _that = this;
+switch (_that) {
+case _LoginRequest() when $default != null:
+return $default(_that.pinID,_that.pinCode);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$_LoginRequestCopyWith<$Res>
-    implements $LoginRequestCopyWith<$Res> {
-  factory _$$_LoginRequestCopyWith(
-    _$_LoginRequest value,
-    $Res Function(_$_LoginRequest) then,
-  ) = __$$_LoginRequestCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String pinID, int pinCode});
+
+
+class _LoginRequest extends LoginRequest {
+  const _LoginRequest({required this.pinID, required this.pinCode}): super._();
+  
+
+@override final  String pinID;
+@override final  int pinCode;
+
+/// Create a copy of LoginRequest
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$LoginRequestCopyWith<_LoginRequest> get copyWith => __$LoginRequestCopyWithImpl<_LoginRequest>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoginRequest&&(identical(other.pinID, pinID) || other.pinID == pinID)&&(identical(other.pinCode, pinCode) || other.pinCode == pinCode));
 }
 
-/// @nodoc
-class __$$_LoginRequestCopyWithImpl<$Res>
-    extends _$LoginRequestCopyWithImpl<$Res, _$_LoginRequest>
-    implements _$$_LoginRequestCopyWith<$Res> {
-  __$$_LoginRequestCopyWithImpl(
-    _$_LoginRequest _value,
-    $Res Function(_$_LoginRequest) _then,
-  ) : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? pinID = null, Object? pinCode = null}) {
-    return _then(
-      _$_LoginRequest(
-        pinID:
-            null == pinID
-                ? _value.pinID
-                : pinID // ignore: cast_nullable_to_non_nullable
-                    as String,
-        pinCode:
-            null == pinCode
-                ? _value.pinCode
-                : pinCode // ignore: cast_nullable_to_non_nullable
-                    as int,
-      ),
-    );
-  }
+@override
+int get hashCode {
+    return Object.hash(runtimeType,pinID,pinCode);
 }
 
-/// @nodoc
-
-class _$_LoginRequest extends _LoginRequest {
-  const _$_LoginRequest({required this.pinID, required this.pinCode})
-    : super._();
-
-  @override
-  final String pinID;
-  @override
-  final int pinCode;
-
-  @override
-  String toString() {
+@override
+String toString() {
     return 'LoginRequest(pinID: $pinID, pinCode: $pinCode)';
-  }
-
-  @override
-  bool operator ==(dynamic other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$_LoginRequest &&
-            (identical(other.pinID, pinID) || other.pinID == pinID) &&
-            (identical(other.pinCode, pinCode) || other.pinCode == pinCode));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, pinID, pinCode);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$_LoginRequestCopyWith<_$_LoginRequest> get copyWith =>
-      __$$_LoginRequestCopyWithImpl<_$_LoginRequest>(this, _$identity);
 }
 
-abstract class _LoginRequest extends LoginRequest {
-  const factory _LoginRequest({
-    required final String pinID,
-    required final int pinCode,
-  }) = _$_LoginRequest;
-  const _LoginRequest._() : super._();
 
-  @override
-  String get pinID;
-  @override
-  int get pinCode;
-  @override
-  @JsonKey(ignore: true)
-  _$$_LoginRequestCopyWith<_$_LoginRequest> get copyWith =>
-      throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract mixin class _$LoginRequestCopyWith<$Res> implements $LoginRequestCopyWith<$Res> {
+  factory _$LoginRequestCopyWith(_LoginRequest value, $Res Function(_LoginRequest) _then) = __$LoginRequestCopyWithImpl;
+@override @useResult
+$Res call({
+ String pinID, int pinCode
+});
+
+
+
+
+}
+/// @nodoc
+class __$LoginRequestCopyWithImpl<$Res>
+    implements _$LoginRequestCopyWith<$Res> {
+  __$LoginRequestCopyWithImpl(this._self, this._then);
+
+  final _LoginRequest _self;
+  final $Res Function(_LoginRequest) _then;
+
+/// Create a copy of LoginRequest
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? pinID = null,Object? pinCode = null,}) {
+  return _then(_LoginRequest(
+pinID: null == pinID ? _self.pinID : pinID // ignore: cast_nullable_to_non_nullable
+as String,pinCode: null == pinCode ? _self.pinCode : pinCode // ignore: cast_nullable_to_non_nullable
+as int,
+  ));
+}
+
+
 }
 
 /// @nodoc
 mixin _$LoginResponse {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String token) success,
-    required TResult Function() invalidCode,
-    required TResult Function() expiredCode,
-    required TResult Function(ResultErrorType errorType) otherError,
-  }) => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String token)? success,
-    TResult? Function()? invalidCode,
-    TResult? Function()? expiredCode,
-    TResult? Function(ResultErrorType errorType)? otherError,
-  }) => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String token)? success,
-    TResult Function()? invalidCode,
-    TResult Function()? expiredCode,
-    TResult Function(ResultErrorType errorType)? otherError,
-    required TResult orElse(),
-  }) => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_LoginResponseSuccess value) success,
-    required TResult Function(_LoginResponseInvalidCode value) invalidCode,
-    required TResult Function(_LoginResponseExpiredCode value) expiredCode,
-    required TResult Function(_LoginResponseOtherError value) otherError,
-  }) => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_LoginResponseSuccess value)? success,
-    TResult? Function(_LoginResponseInvalidCode value)? invalidCode,
-    TResult? Function(_LoginResponseExpiredCode value)? expiredCode,
-    TResult? Function(_LoginResponseOtherError value)? otherError,
-  }) => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_LoginResponseSuccess value)? success,
-    TResult Function(_LoginResponseInvalidCode value)? invalidCode,
-    TResult Function(_LoginResponseExpiredCode value)? expiredCode,
-    TResult Function(_LoginResponseOtherError value)? otherError,
-    required TResult orElse(),
-  }) => throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is LoginResponse);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+    return 'LoginResponse()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $LoginResponseCopyWith<$Res> {
-  factory $LoginResponseCopyWith(
-    LoginResponse value,
-    $Res Function(LoginResponse) then,
-  ) = _$LoginResponseCopyWithImpl<$Res, LoginResponse>;
+class $LoginResponseCopyWith<$Res>  {
+$LoginResponseCopyWith(LoginResponse _, $Res Function(LoginResponse) __);
+}
+
+
+/// Adds pattern-matching-related methods to [LoginResponse].
+extension LoginResponsePatterns on LoginResponse {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _LoginResponseSuccess value)?  success,TResult Function( _LoginResponseInvalidCode value)?  invalidCode,TResult Function( _LoginResponseExpiredCode value)?  expiredCode,TResult Function( _LoginResponseOtherError value)?  otherError,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _LoginResponseSuccess() when success != null:
+return success(_that);case _LoginResponseInvalidCode() when invalidCode != null:
+return invalidCode(_that);case _LoginResponseExpiredCode() when expiredCode != null:
+return expiredCode(_that);case _LoginResponseOtherError() when otherError != null:
+return otherError(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _LoginResponseSuccess value)  success,required TResult Function( _LoginResponseInvalidCode value)  invalidCode,required TResult Function( _LoginResponseExpiredCode value)  expiredCode,required TResult Function( _LoginResponseOtherError value)  otherError,}){
+final _that = this;
+switch (_that) {
+case _LoginResponseSuccess():
+return success(_that);case _LoginResponseInvalidCode():
+return invalidCode(_that);case _LoginResponseExpiredCode():
+return expiredCode(_that);case _LoginResponseOtherError():
+return otherError(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _LoginResponseSuccess value)?  success,TResult? Function( _LoginResponseInvalidCode value)?  invalidCode,TResult? Function( _LoginResponseExpiredCode value)?  expiredCode,TResult? Function( _LoginResponseOtherError value)?  otherError,}){
+final _that = this;
+switch (_that) {
+case _LoginResponseSuccess() when success != null:
+return success(_that);case _LoginResponseInvalidCode() when invalidCode != null:
+return invalidCode(_that);case _LoginResponseExpiredCode() when expiredCode != null:
+return expiredCode(_that);case _LoginResponseOtherError() when otherError != null:
+return otherError(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String token)?  success,TResult Function()?  invalidCode,TResult Function()?  expiredCode,TResult Function( ResultErrorType errorType)?  otherError,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _LoginResponseSuccess() when success != null:
+return success(_that.token);case _LoginResponseInvalidCode() when invalidCode != null:
+return invalidCode();case _LoginResponseExpiredCode() when expiredCode != null:
+return expiredCode();case _LoginResponseOtherError() when otherError != null:
+return otherError(_that.errorType);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String token)  success,required TResult Function()  invalidCode,required TResult Function()  expiredCode,required TResult Function( ResultErrorType errorType)  otherError,}) {final _that = this;
+switch (_that) {
+case _LoginResponseSuccess():
+return success(_that.token);case _LoginResponseInvalidCode():
+return invalidCode();case _LoginResponseExpiredCode():
+return expiredCode();case _LoginResponseOtherError():
+return otherError(_that.errorType);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String token)?  success,TResult? Function()?  invalidCode,TResult? Function()?  expiredCode,TResult? Function( ResultErrorType errorType)?  otherError,}) {final _that = this;
+switch (_that) {
+case _LoginResponseSuccess() when success != null:
+return success(_that.token);case _LoginResponseInvalidCode() when invalidCode != null:
+return invalidCode();case _LoginResponseExpiredCode() when expiredCode != null:
+return expiredCode();case _LoginResponseOtherError() when otherError != null:
+return otherError(_that.errorType);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-class _$LoginResponseCopyWithImpl<$Res, $Val extends LoginResponse>
-    implements $LoginResponseCopyWith<$Res> {
-  _$LoginResponseCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+
+class _LoginResponseSuccess extends LoginResponse {
+  const _LoginResponseSuccess({required this.token}): super._();
+  
+
+ final  String token;
+
+/// Create a copy of LoginResponse
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$LoginResponseSuccessCopyWith<_LoginResponseSuccess> get copyWith => __$LoginResponseSuccessCopyWithImpl<_LoginResponseSuccess>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoginResponseSuccess&&(identical(other.token, token) || other.token == token));
 }
 
-/// @nodoc
-abstract class _$$_LoginResponseSuccessCopyWith<$Res> {
-  factory _$$_LoginResponseSuccessCopyWith(
-    _$_LoginResponseSuccess value,
-    $Res Function(_$_LoginResponseSuccess) then,
-  ) = __$$_LoginResponseSuccessCopyWithImpl<$Res>;
-  @useResult
-  $Res call({String token});
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,token);
 }
 
-/// @nodoc
-class __$$_LoginResponseSuccessCopyWithImpl<$Res>
-    extends _$LoginResponseCopyWithImpl<$Res, _$_LoginResponseSuccess>
-    implements _$$_LoginResponseSuccessCopyWith<$Res> {
-  __$$_LoginResponseSuccessCopyWithImpl(
-    _$_LoginResponseSuccess _value,
-    $Res Function(_$_LoginResponseSuccess) _then,
-  ) : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? token = null}) {
-    return _then(
-      _$_LoginResponseSuccess(
-        token:
-            null == token
-                ? _value.token
-                : token // ignore: cast_nullable_to_non_nullable
-                    as String,
-      ),
-    );
-  }
-}
-
-/// @nodoc
-
-class _$_LoginResponseSuccess extends _LoginResponseSuccess {
-  const _$_LoginResponseSuccess({required this.token}) : super._();
-
-  @override
-  final String token;
-
-  @override
-  String toString() {
+@override
+String toString() {
     return 'LoginResponse.success(token: $token)';
-  }
-
-  @override
-  bool operator ==(dynamic other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$_LoginResponseSuccess &&
-            (identical(other.token, token) || other.token == token));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, token);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$_LoginResponseSuccessCopyWith<_$_LoginResponseSuccess> get copyWith =>
-      __$$_LoginResponseSuccessCopyWithImpl<_$_LoginResponseSuccess>(
-        this,
-        _$identity,
-      );
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String token) success,
-    required TResult Function() invalidCode,
-    required TResult Function() expiredCode,
-    required TResult Function(ResultErrorType errorType) otherError,
-  }) {
-    return success(token);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String token)? success,
-    TResult? Function()? invalidCode,
-    TResult? Function()? expiredCode,
-    TResult? Function(ResultErrorType errorType)? otherError,
-  }) {
-    return success?.call(token);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String token)? success,
-    TResult Function()? invalidCode,
-    TResult Function()? expiredCode,
-    TResult Function(ResultErrorType errorType)? otherError,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(token);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_LoginResponseSuccess value) success,
-    required TResult Function(_LoginResponseInvalidCode value) invalidCode,
-    required TResult Function(_LoginResponseExpiredCode value) expiredCode,
-    required TResult Function(_LoginResponseOtherError value) otherError,
-  }) {
-    return success(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_LoginResponseSuccess value)? success,
-    TResult? Function(_LoginResponseInvalidCode value)? invalidCode,
-    TResult? Function(_LoginResponseExpiredCode value)? expiredCode,
-    TResult? Function(_LoginResponseOtherError value)? otherError,
-  }) {
-    return success?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_LoginResponseSuccess value)? success,
-    TResult Function(_LoginResponseInvalidCode value)? invalidCode,
-    TResult Function(_LoginResponseExpiredCode value)? expiredCode,
-    TResult Function(_LoginResponseOtherError value)? otherError,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class _LoginResponseSuccess extends LoginResponse {
-  const factory _LoginResponseSuccess({required final String token}) =
-      _$_LoginResponseSuccess;
-  const _LoginResponseSuccess._() : super._();
 
-  String get token;
-  @JsonKey(ignore: true)
-  _$$_LoginResponseSuccessCopyWith<_$_LoginResponseSuccess> get copyWith =>
-      throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_LoginResponseInvalidCodeCopyWith<$Res> {
-  factory _$$_LoginResponseInvalidCodeCopyWith(
-    _$_LoginResponseInvalidCode value,
-    $Res Function(_$_LoginResponseInvalidCode) then,
-  ) = __$$_LoginResponseInvalidCodeCopyWithImpl<$Res>;
+abstract mixin class _$LoginResponseSuccessCopyWith<$Res> implements $LoginResponseCopyWith<$Res> {
+  factory _$LoginResponseSuccessCopyWith(_LoginResponseSuccess value, $Res Function(_LoginResponseSuccess) _then) = __$LoginResponseSuccessCopyWithImpl;
+@useResult
+$Res call({
+ String token
+});
+
+
+
+
+}
+/// @nodoc
+class __$LoginResponseSuccessCopyWithImpl<$Res>
+    implements _$LoginResponseSuccessCopyWith<$Res> {
+  __$LoginResponseSuccessCopyWithImpl(this._self, this._then);
+
+  final _LoginResponseSuccess _self;
+  final $Res Function(_LoginResponseSuccess) _then;
+
+/// Create a copy of LoginResponse
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? token = null,}) {
+  return _then(_LoginResponseSuccess(
+token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-/// @nodoc
-class __$$_LoginResponseInvalidCodeCopyWithImpl<$Res>
-    extends _$LoginResponseCopyWithImpl<$Res, _$_LoginResponseInvalidCode>
-    implements _$$_LoginResponseInvalidCodeCopyWith<$Res> {
-  __$$_LoginResponseInvalidCodeCopyWithImpl(
-    _$_LoginResponseInvalidCode _value,
-    $Res Function(_$_LoginResponseInvalidCode) _then,
-  ) : super(_value, _then);
+
 }
 
 /// @nodoc
 
-class _$_LoginResponseInvalidCode extends _LoginResponseInvalidCode {
-  const _$_LoginResponseInvalidCode() : super._();
 
-  @override
-  String toString() {
+class _LoginResponseInvalidCode extends LoginResponse {
+  const _LoginResponseInvalidCode(): super._();
+  
+
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoginResponseInvalidCode);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
     return 'LoginResponse.invalidCode()';
-  }
-
-  @override
-  bool operator ==(dynamic other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$_LoginResponseInvalidCode);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String token) success,
-    required TResult Function() invalidCode,
-    required TResult Function() expiredCode,
-    required TResult Function(ResultErrorType errorType) otherError,
-  }) {
-    return invalidCode();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String token)? success,
-    TResult? Function()? invalidCode,
-    TResult? Function()? expiredCode,
-    TResult? Function(ResultErrorType errorType)? otherError,
-  }) {
-    return invalidCode?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String token)? success,
-    TResult Function()? invalidCode,
-    TResult Function()? expiredCode,
-    TResult Function(ResultErrorType errorType)? otherError,
-    required TResult orElse(),
-  }) {
-    if (invalidCode != null) {
-      return invalidCode();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_LoginResponseSuccess value) success,
-    required TResult Function(_LoginResponseInvalidCode value) invalidCode,
-    required TResult Function(_LoginResponseExpiredCode value) expiredCode,
-    required TResult Function(_LoginResponseOtherError value) otherError,
-  }) {
-    return invalidCode(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_LoginResponseSuccess value)? success,
-    TResult? Function(_LoginResponseInvalidCode value)? invalidCode,
-    TResult? Function(_LoginResponseExpiredCode value)? expiredCode,
-    TResult? Function(_LoginResponseOtherError value)? otherError,
-  }) {
-    return invalidCode?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_LoginResponseSuccess value)? success,
-    TResult Function(_LoginResponseInvalidCode value)? invalidCode,
-    TResult Function(_LoginResponseExpiredCode value)? expiredCode,
-    TResult Function(_LoginResponseOtherError value)? otherError,
-    required TResult orElse(),
-  }) {
-    if (invalidCode != null) {
-      return invalidCode(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class _LoginResponseInvalidCode extends LoginResponse {
-  const factory _LoginResponseInvalidCode() = _$_LoginResponseInvalidCode;
-  const _LoginResponseInvalidCode._() : super._();
+
 }
 
-/// @nodoc
-abstract class _$$_LoginResponseExpiredCodeCopyWith<$Res> {
-  factory _$$_LoginResponseExpiredCodeCopyWith(
-    _$_LoginResponseExpiredCode value,
-    $Res Function(_$_LoginResponseExpiredCode) then,
-  ) = __$$_LoginResponseExpiredCodeCopyWithImpl<$Res>;
-}
 
-/// @nodoc
-class __$$_LoginResponseExpiredCodeCopyWithImpl<$Res>
-    extends _$LoginResponseCopyWithImpl<$Res, _$_LoginResponseExpiredCode>
-    implements _$$_LoginResponseExpiredCodeCopyWith<$Res> {
-  __$$_LoginResponseExpiredCodeCopyWithImpl(
-    _$_LoginResponseExpiredCode _value,
-    $Res Function(_$_LoginResponseExpiredCode) _then,
-  ) : super(_value, _then);
-}
+
 
 /// @nodoc
 
-class _$_LoginResponseExpiredCode extends _LoginResponseExpiredCode {
-  const _$_LoginResponseExpiredCode() : super._();
 
-  @override
-  String toString() {
+class _LoginResponseExpiredCode extends LoginResponse {
+  const _LoginResponseExpiredCode(): super._();
+  
+
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoginResponseExpiredCode);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
     return 'LoginResponse.expiredCode()';
-  }
-
-  @override
-  bool operator ==(dynamic other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$_LoginResponseExpiredCode);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String token) success,
-    required TResult Function() invalidCode,
-    required TResult Function() expiredCode,
-    required TResult Function(ResultErrorType errorType) otherError,
-  }) {
-    return expiredCode();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String token)? success,
-    TResult? Function()? invalidCode,
-    TResult? Function()? expiredCode,
-    TResult? Function(ResultErrorType errorType)? otherError,
-  }) {
-    return expiredCode?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String token)? success,
-    TResult Function()? invalidCode,
-    TResult Function()? expiredCode,
-    TResult Function(ResultErrorType errorType)? otherError,
-    required TResult orElse(),
-  }) {
-    if (expiredCode != null) {
-      return expiredCode();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_LoginResponseSuccess value) success,
-    required TResult Function(_LoginResponseInvalidCode value) invalidCode,
-    required TResult Function(_LoginResponseExpiredCode value) expiredCode,
-    required TResult Function(_LoginResponseOtherError value) otherError,
-  }) {
-    return expiredCode(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_LoginResponseSuccess value)? success,
-    TResult? Function(_LoginResponseInvalidCode value)? invalidCode,
-    TResult? Function(_LoginResponseExpiredCode value)? expiredCode,
-    TResult? Function(_LoginResponseOtherError value)? otherError,
-  }) {
-    return expiredCode?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_LoginResponseSuccess value)? success,
-    TResult Function(_LoginResponseInvalidCode value)? invalidCode,
-    TResult Function(_LoginResponseExpiredCode value)? expiredCode,
-    TResult Function(_LoginResponseOtherError value)? otherError,
-    required TResult orElse(),
-  }) {
-    if (expiredCode != null) {
-      return expiredCode(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class _LoginResponseExpiredCode extends LoginResponse {
-  const factory _LoginResponseExpiredCode() = _$_LoginResponseExpiredCode;
-  const _LoginResponseExpiredCode._() : super._();
+
 }
 
-/// @nodoc
-abstract class _$$_LoginResponseOtherErrorCopyWith<$Res> {
-  factory _$$_LoginResponseOtherErrorCopyWith(
-    _$_LoginResponseOtherError value,
-    $Res Function(_$_LoginResponseOtherError) then,
-  ) = __$$_LoginResponseOtherErrorCopyWithImpl<$Res>;
-  @useResult
-  $Res call({ResultErrorType errorType});
-}
 
-/// @nodoc
-class __$$_LoginResponseOtherErrorCopyWithImpl<$Res>
-    extends _$LoginResponseCopyWithImpl<$Res, _$_LoginResponseOtherError>
-    implements _$$_LoginResponseOtherErrorCopyWith<$Res> {
-  __$$_LoginResponseOtherErrorCopyWithImpl(
-    _$_LoginResponseOtherError _value,
-    $Res Function(_$_LoginResponseOtherError) _then,
-  ) : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? errorType = null}) {
-    return _then(
-      _$_LoginResponseOtherError(
-        null == errorType
-            ? _value.errorType
-            : errorType // ignore: cast_nullable_to_non_nullable
-                as ResultErrorType,
-      ),
-    );
-  }
-}
 
 /// @nodoc
 
-class _$_LoginResponseOtherError extends _LoginResponseOtherError {
-  const _$_LoginResponseOtherError(this.errorType) : super._();
 
-  @override
-  final ResultErrorType errorType;
+class _LoginResponseOtherError extends LoginResponse {
+  const _LoginResponseOtherError(this.errorType): super._();
+  
 
-  @override
-  String toString() {
+ final  ResultErrorType errorType;
+
+/// Create a copy of LoginResponse
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$LoginResponseOtherErrorCopyWith<_LoginResponseOtherError> get copyWith => __$LoginResponseOtherErrorCopyWithImpl<_LoginResponseOtherError>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoginResponseOtherError&&(identical(other.errorType, errorType) || other.errorType == errorType));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,errorType);
+}
+
+@override
+String toString() {
     return 'LoginResponse.otherError(errorType: $errorType)';
-  }
-
-  @override
-  bool operator ==(dynamic other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$_LoginResponseOtherError &&
-            (identical(other.errorType, errorType) ||
-                other.errorType == errorType));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, errorType);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$_LoginResponseOtherErrorCopyWith<_$_LoginResponseOtherError>
-  get copyWith =>
-      __$$_LoginResponseOtherErrorCopyWithImpl<_$_LoginResponseOtherError>(
-        this,
-        _$identity,
-      );
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String token) success,
-    required TResult Function() invalidCode,
-    required TResult Function() expiredCode,
-    required TResult Function(ResultErrorType errorType) otherError,
-  }) {
-    return otherError(errorType);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String token)? success,
-    TResult? Function()? invalidCode,
-    TResult? Function()? expiredCode,
-    TResult? Function(ResultErrorType errorType)? otherError,
-  }) {
-    return otherError?.call(errorType);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String token)? success,
-    TResult Function()? invalidCode,
-    TResult Function()? expiredCode,
-    TResult Function(ResultErrorType errorType)? otherError,
-    required TResult orElse(),
-  }) {
-    if (otherError != null) {
-      return otherError(errorType);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_LoginResponseSuccess value) success,
-    required TResult Function(_LoginResponseInvalidCode value) invalidCode,
-    required TResult Function(_LoginResponseExpiredCode value) expiredCode,
-    required TResult Function(_LoginResponseOtherError value) otherError,
-  }) {
-    return otherError(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_LoginResponseSuccess value)? success,
-    TResult? Function(_LoginResponseInvalidCode value)? invalidCode,
-    TResult? Function(_LoginResponseExpiredCode value)? expiredCode,
-    TResult? Function(_LoginResponseOtherError value)? otherError,
-  }) {
-    return otherError?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_LoginResponseSuccess value)? success,
-    TResult Function(_LoginResponseInvalidCode value)? invalidCode,
-    TResult Function(_LoginResponseExpiredCode value)? expiredCode,
-    TResult Function(_LoginResponseOtherError value)? otherError,
-    required TResult orElse(),
-  }) {
-    if (otherError != null) {
-      return otherError(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class _LoginResponseOtherError extends LoginResponse {
-  const factory _LoginResponseOtherError(final ResultErrorType errorType) =
-      _$_LoginResponseOtherError;
-  const _LoginResponseOtherError._() : super._();
 
-  ResultErrorType get errorType;
-  @JsonKey(ignore: true)
-  _$$_LoginResponseOtherErrorCopyWith<_$_LoginResponseOtherError>
-  get copyWith => throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class _$LoginResponseOtherErrorCopyWith<$Res> implements $LoginResponseCopyWith<$Res> {
+  factory _$LoginResponseOtherErrorCopyWith(_LoginResponseOtherError value, $Res Function(_LoginResponseOtherError) _then) = __$LoginResponseOtherErrorCopyWithImpl;
+@useResult
+$Res call({
+ ResultErrorType errorType
+});
+
+
+
+
+}
+/// @nodoc
+class __$LoginResponseOtherErrorCopyWithImpl<$Res>
+    implements _$LoginResponseOtherErrorCopyWith<$Res> {
+  __$LoginResponseOtherErrorCopyWithImpl(this._self, this._then);
+
+  final _LoginResponseOtherError _self;
+  final $Res Function(_LoginResponseOtherError) _then;
+
+/// Create a copy of LoginResponse
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? errorType = null,}) {
+  return _then(_LoginResponseOtherError(
+null == errorType ? _self.errorType : errorType // ignore: cast_nullable_to_non_nullable
+as ResultErrorType,
+  ));
+}
+
+
+}
+
+// dart format on

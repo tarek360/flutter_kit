@@ -15,8 +15,8 @@ class FrogTheme extends InheritedWidget {
   // final UIKitBuilders _uiKit;
 
   static FrogTheme of(BuildContext context) {
-    final FrogTheme? result =
-        context.dependOnInheritedWidgetOfExactType<FrogTheme>();
+    final FrogTheme? result = context
+        .dependOnInheritedWidgetOfExactType<FrogTheme>();
     assert(result != null, 'No FrogTheme found in context');
     return result!;
   }

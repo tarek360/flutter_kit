@@ -53,11 +53,8 @@ class GetOneTimePinCodeViewmodel
     );
     result.when(
       success: (data) => state = XFormState.submitted(data),
-      failure:
-          (error) =>
-              state = XFormState.error(
-                _networkErrorMessageMapper.transform(error),
-              ),
+      failure: (error) =>
+          state = XFormState.error(_networkErrorMessageMapper.transform(error)),
     );
   }
 

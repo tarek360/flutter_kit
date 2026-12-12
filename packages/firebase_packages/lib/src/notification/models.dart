@@ -19,10 +19,9 @@ abstract class LougaRemoteNotification with _$LougaRemoteNotification {
       (message['is_background'] as String?) ?? 'true',
     );
     final configJSONString = message['config'];
-    final config =
-        configJSONString != null
-            ? jsonDecode(configJSONString as String) as Map<String, dynamic>
-            : <String, dynamic>{};
+    final config = configJSONString != null
+        ? jsonDecode(configJSONString as String) as Map<String, dynamic>
+        : <String, dynamic>{};
 
     return LougaRemoteNotification(
       triggerID: config['trigger_id'] as String?,

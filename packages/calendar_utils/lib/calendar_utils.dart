@@ -56,20 +56,20 @@ String formatTimeRange(
   DateTime end, {
   bool format24Hours = false,
 }) {
-  final startHour =
-      format24Hours
-          ? start.hour.toString().padLeft(2, '0')
-          : (start.hour % 12 == 0 ? '12' : (start.hour % 12).toString());
-  final endHour =
-      format24Hours
-          ? end.hour.toString().padLeft(2, '0')
-          : (end.hour % 12 == 0 ? '12' : (end.hour % 12).toString());
+  final startHour = format24Hours
+      ? start.hour.toString().padLeft(2, '0')
+      : (start.hour % 12 == 0 ? '12' : (start.hour % 12).toString());
+  final endHour = format24Hours
+      ? end.hour.toString().padLeft(2, '0')
+      : (end.hour % 12 == 0 ? '12' : (end.hour % 12).toString());
   final startMinute = start.minute.toString().padLeft(2, '0');
   final endMinute = end.minute.toString().padLeft(2, '0');
-  final startPeriod =
-      format24Hours ? '' : DateFormat('a').format(start).toLowerCase();
-  final endPeriod =
-      format24Hours ? '' : DateFormat('a').format(end).toLowerCase();
+  final startPeriod = format24Hours
+      ? ''
+      : DateFormat('a').format(start).toLowerCase();
+  final endPeriod = format24Hours
+      ? ''
+      : DateFormat('a').format(end).toLowerCase();
   return '$startHour:$startMinute$startPeriod - $endHour:$endMinute$endPeriod';
 }
 
@@ -77,8 +77,9 @@ String formatTimeRange(
 (List<DateTime>, int) getWeekdaysStartingOnSunday(DateTime now) {
   const weekStartDay = 1;
 
-  final currentWeekday =
-      now.weekday == DateTime.sunday ? weekStartDay : now.weekday + 1;
+  final currentWeekday = now.weekday == DateTime.sunday
+      ? weekStartDay
+      : now.weekday + 1;
   final currentWeekdayIndex = currentWeekday - 1;
 
   final startDay = now.subtract(Duration(days: currentWeekday - weekStartDay));

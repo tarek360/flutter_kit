@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'model.dart';
@@ -9,462 +9,556 @@ part of 'model.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
-);
-
-MessageOutPaginationMetadata _$MessageOutPaginationMetadataFromJson(
-  Map<String, dynamic> json,
-) {
-  return _MessageOutPaginationMetadata.fromJson(json);
-}
 
 /// @nodoc
 mixin _$MessageOutPaginationMetadata {
-  @JsonKey(name: 'TotalPages')
-  int get totalPages => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'TotalPages') int get totalPages;
+/// Create a copy of MessageOutPaginationMetadata
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$MessageOutPaginationMetadataCopyWith<MessageOutPaginationMetadata> get copyWith => _$MessageOutPaginationMetadataCopyWithImpl<MessageOutPaginationMetadata>(this as MessageOutPaginationMetadata, _$identity);
 
   /// Serializes this MessageOutPaginationMetadata to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of MessageOutPaginationMetadata
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $MessageOutPaginationMetadataCopyWith<MessageOutPaginationMetadata>
-  get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  final _this = this as MessageOutPaginationMetadata;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageOutPaginationMetadata&&(identical(other.totalPages, _this.totalPages) || other.totalPages == _this.totalPages));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+  final _this = this as MessageOutPaginationMetadata;
+  return Object.hash(runtimeType,_this.totalPages);
+}
+
+@override
+String toString() {
+  final _this = this as MessageOutPaginationMetadata;
+  return 'MessageOutPaginationMetadata(totalPages: ${_this.totalPages})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $MessageOutPaginationMetadataCopyWith<$Res> {
-  factory $MessageOutPaginationMetadataCopyWith(
-    MessageOutPaginationMetadata value,
-    $Res Function(MessageOutPaginationMetadata) then,
-  ) =
-      _$MessageOutPaginationMetadataCopyWithImpl<
-        $Res,
-        MessageOutPaginationMetadata
-      >;
-  @useResult
-  $Res call({@JsonKey(name: 'TotalPages') int totalPages});
-}
+abstract mixin class $MessageOutPaginationMetadataCopyWith<$Res>  {
+  factory $MessageOutPaginationMetadataCopyWith(MessageOutPaginationMetadata value, $Res Function(MessageOutPaginationMetadata) _then) = _$MessageOutPaginationMetadataCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'TotalPages') int totalPages
+});
 
+
+
+
+}
 /// @nodoc
-class _$MessageOutPaginationMetadataCopyWithImpl<
-  $Res,
-  $Val extends MessageOutPaginationMetadata
->
+class _$MessageOutPaginationMetadataCopyWithImpl<$Res>
     implements $MessageOutPaginationMetadataCopyWith<$Res> {
-  _$MessageOutPaginationMetadataCopyWithImpl(this._value, this._then);
+  _$MessageOutPaginationMetadataCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final MessageOutPaginationMetadata _self;
+  final $Res Function(MessageOutPaginationMetadata) _then;
 
-  /// Create a copy of MessageOutPaginationMetadata
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? totalPages = null}) {
-    return _then(
-      _value.copyWith(
-            totalPages:
-                null == totalPages
-                    ? _value.totalPages
-                    : totalPages // ignore: cast_nullable_to_non_nullable
-                        as int,
-          )
-          as $Val,
-    );
-  }
+/// Create a copy of MessageOutPaginationMetadata
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? totalPages = null,}) {
+  return _then(MessageOutPaginationMetadata(
+totalPages: null == totalPages ? _self.totalPages : totalPages // ignore: cast_nullable_to_non_nullable
+as int,
+  ));
 }
 
-/// @nodoc
-abstract class _$$MessageOutPaginationMetadataImplCopyWith<$Res>
-    implements $MessageOutPaginationMetadataCopyWith<$Res> {
-  factory _$$MessageOutPaginationMetadataImplCopyWith(
-    _$MessageOutPaginationMetadataImpl value,
-    $Res Function(_$MessageOutPaginationMetadataImpl) then,
-  ) = __$$MessageOutPaginationMetadataImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({@JsonKey(name: 'TotalPages') int totalPages});
 }
 
-/// @nodoc
-class __$$MessageOutPaginationMetadataImplCopyWithImpl<$Res>
-    extends
-        _$MessageOutPaginationMetadataCopyWithImpl<
-          $Res,
-          _$MessageOutPaginationMetadataImpl
-        >
-    implements _$$MessageOutPaginationMetadataImplCopyWith<$Res> {
-  __$$MessageOutPaginationMetadataImplCopyWithImpl(
-    _$MessageOutPaginationMetadataImpl _value,
-    $Res Function(_$MessageOutPaginationMetadataImpl) _then,
-  ) : super(_value, _then);
 
-  /// Create a copy of MessageOutPaginationMetadata
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? totalPages = null}) {
-    return _then(
-      _$MessageOutPaginationMetadataImpl(
-        totalPages:
-            null == totalPages
-                ? _value.totalPages
-                : totalPages // ignore: cast_nullable_to_non_nullable
-                    as int,
-      ),
-    );
-  }
+/// Adds pattern-matching-related methods to [MessageOutPaginationMetadata].
+extension MessageOutPaginationMetadataPatterns on MessageOutPaginationMetadata {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _MessageOutPaginationMetadata value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _MessageOutPaginationMetadata() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _MessageOutPaginationMetadata value)  $default,){
+final _that = this;
+switch (_that) {
+case _MessageOutPaginationMetadata():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _MessageOutPaginationMetadata value)?  $default,){
+final _that = this;
+switch (_that) {
+case _MessageOutPaginationMetadata() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'TotalPages')  int totalPages)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _MessageOutPaginationMetadata() when $default != null:
+return $default(_that.totalPages);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'TotalPages')  int totalPages)  $default,) {final _that = this;
+switch (_that) {
+case _MessageOutPaginationMetadata():
+return $default(_that.totalPages);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'TotalPages')  int totalPages)?  $default,) {final _that = this;
+switch (_that) {
+case _MessageOutPaginationMetadata() when $default != null:
+return $default(_that.totalPages);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$MessageOutPaginationMetadataImpl
-    implements _MessageOutPaginationMetadata {
-  _$MessageOutPaginationMetadataImpl({
-    @JsonKey(name: 'TotalPages') this.totalPages = 1,
-  });
 
-  factory _$MessageOutPaginationMetadataImpl.fromJson(
-    Map<String, dynamic> json,
-  ) => _$$MessageOutPaginationMetadataImplFromJson(json);
+class _MessageOutPaginationMetadata implements MessageOutPaginationMetadata {
+   _MessageOutPaginationMetadata({@JsonKey(name: 'TotalPages') this.totalPages = 1});
+  factory _MessageOutPaginationMetadata.fromJson(Map<String, dynamic> json) => _$MessageOutPaginationMetadataFromJson(json);
 
-  @override
-  @JsonKey(name: 'TotalPages')
-  final int totalPages;
+@override@JsonKey(name: 'TotalPages') final  int totalPages;
 
-  @override
-  String toString() {
-    return 'MessageOutPaginationMetadata(totalPages: $totalPages)';
-  }
+/// Create a copy of MessageOutPaginationMetadata
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$MessageOutPaginationMetadataCopyWith<_MessageOutPaginationMetadata> get copyWith => __$MessageOutPaginationMetadataCopyWithImpl<_MessageOutPaginationMetadata>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$MessageOutPaginationMetadataImpl &&
-            (identical(other.totalPages, totalPages) ||
-                other.totalPages == totalPages));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(runtimeType, totalPages);
-
-  /// Create a copy of MessageOutPaginationMetadata
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$MessageOutPaginationMetadataImplCopyWith<
-    _$MessageOutPaginationMetadataImpl
-  >
-  get copyWith => __$$MessageOutPaginationMetadataImplCopyWithImpl<
-    _$MessageOutPaginationMetadataImpl
-  >(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$MessageOutPaginationMetadataImplToJson(this);
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$MessageOutPaginationMetadataToJson(this, );
 }
 
-abstract class _MessageOutPaginationMetadata
-    implements MessageOutPaginationMetadata {
-  factory _MessageOutPaginationMetadata({
-    @JsonKey(name: 'TotalPages') final int totalPages,
-  }) = _$MessageOutPaginationMetadataImpl;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageOutPaginationMetadata&&(identical(other.totalPages, totalPages) || other.totalPages == totalPages));
+}
 
-  factory _MessageOutPaginationMetadata.fromJson(Map<String, dynamic> json) =
-      _$MessageOutPaginationMetadataImpl.fromJson;
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+    return Object.hash(runtimeType,totalPages);
+}
 
-  @override
-  @JsonKey(name: 'TotalPages')
-  int get totalPages;
+@override
+String toString() {
+    return 'MessageOutPaginationMetadata(totalPages: $totalPages)';
+}
 
-  /// Create a copy of MessageOutPaginationMetadata
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$MessageOutPaginationMetadataImplCopyWith<
-    _$MessageOutPaginationMetadataImpl
-  >
-  get copyWith => throw _privateConstructorUsedError;
+
+}
+
+/// @nodoc
+abstract mixin class _$MessageOutPaginationMetadataCopyWith<$Res> implements $MessageOutPaginationMetadataCopyWith<$Res> {
+  factory _$MessageOutPaginationMetadataCopyWith(_MessageOutPaginationMetadata value, $Res Function(_MessageOutPaginationMetadata) _then) = __$MessageOutPaginationMetadataCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'TotalPages') int totalPages
+});
+
+
+
+
+}
+/// @nodoc
+class __$MessageOutPaginationMetadataCopyWithImpl<$Res>
+    implements _$MessageOutPaginationMetadataCopyWith<$Res> {
+  __$MessageOutPaginationMetadataCopyWithImpl(this._self, this._then);
+
+  final _MessageOutPaginationMetadata _self;
+  final $Res Function(_MessageOutPaginationMetadata) _then;
+
+/// Create a copy of MessageOutPaginationMetadata
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? totalPages = null,}) {
+  return _then(_MessageOutPaginationMetadata(
+totalPages: null == totalPages ? _self.totalPages : totalPages // ignore: cast_nullable_to_non_nullable
+as int,
+  ));
+}
+
+
 }
 
 /// @nodoc
 mixin _$PaginationAndFilter {
-  int get limit => throw _privateConstructorUsedError;
-  int get page => throw _privateConstructorUsedError;
-  String? get sort => throw _privateConstructorUsedError;
-  String? get searchByName => throw _privateConstructorUsedError;
-  String? get searchBy => throw _privateConstructorUsedError;
-  String? get parentId => throw _privateConstructorUsedError;
 
-  /// Create a copy of PaginationAndFilter
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $PaginationAndFilterCopyWith<PaginationAndFilter> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get limit; int get page; String? get sort; String? get searchByName; String? get searchBy; String? get parentId;
+/// Create a copy of PaginationAndFilter
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$PaginationAndFilterCopyWith<PaginationAndFilter> get copyWith => _$PaginationAndFilterCopyWithImpl<PaginationAndFilter>(this as PaginationAndFilter, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as PaginationAndFilter;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PaginationAndFilter&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.page, _this.page) || other.page == _this.page)&&(identical(other.sort, _this.sort) || other.sort == _this.sort)&&(identical(other.searchByName, _this.searchByName) || other.searchByName == _this.searchByName)&&(identical(other.searchBy, _this.searchBy) || other.searchBy == _this.searchBy)&&(identical(other.parentId, _this.parentId) || other.parentId == _this.parentId));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as PaginationAndFilter;
+  return Object.hash(runtimeType,_this.limit,_this.page,_this.sort,_this.searchByName,_this.searchBy,_this.parentId);
+}
+
+@override
+String toString() {
+  final _this = this as PaginationAndFilter;
+  return 'PaginationAndFilter(limit: ${_this.limit}, page: ${_this.page}, sort: ${_this.sort}, searchByName: ${_this.searchByName}, searchBy: ${_this.searchBy}, parentId: ${_this.parentId})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $PaginationAndFilterCopyWith<$Res> {
-  factory $PaginationAndFilterCopyWith(
-    PaginationAndFilter value,
-    $Res Function(PaginationAndFilter) then,
-  ) = _$PaginationAndFilterCopyWithImpl<$Res, PaginationAndFilter>;
-  @useResult
-  $Res call({
-    int limit,
-    int page,
-    String? sort,
-    String? searchByName,
-    String? searchBy,
-    String? parentId,
-  });
-}
+abstract mixin class $PaginationAndFilterCopyWith<$Res>  {
+  factory $PaginationAndFilterCopyWith(PaginationAndFilter value, $Res Function(PaginationAndFilter) _then) = _$PaginationAndFilterCopyWithImpl;
+@useResult
+$Res call({
+ int limit, int page, String? sort, String? searchByName, String? searchBy, String? parentId
+});
 
+
+
+
+}
 /// @nodoc
-class _$PaginationAndFilterCopyWithImpl<$Res, $Val extends PaginationAndFilter>
+class _$PaginationAndFilterCopyWithImpl<$Res>
     implements $PaginationAndFilterCopyWith<$Res> {
-  _$PaginationAndFilterCopyWithImpl(this._value, this._then);
+  _$PaginationAndFilterCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final PaginationAndFilter _self;
+  final $Res Function(PaginationAndFilter) _then;
 
-  /// Create a copy of PaginationAndFilter
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? limit = null,
-    Object? page = null,
-    Object? sort = freezed,
-    Object? searchByName = freezed,
-    Object? searchBy = freezed,
-    Object? parentId = freezed,
-  }) {
-    return _then(
-      _value.copyWith(
-            limit:
-                null == limit
-                    ? _value.limit
-                    : limit // ignore: cast_nullable_to_non_nullable
-                        as int,
-            page:
-                null == page
-                    ? _value.page
-                    : page // ignore: cast_nullable_to_non_nullable
-                        as int,
-            sort:
-                freezed == sort
-                    ? _value.sort
-                    : sort // ignore: cast_nullable_to_non_nullable
-                        as String?,
-            searchByName:
-                freezed == searchByName
-                    ? _value.searchByName
-                    : searchByName // ignore: cast_nullable_to_non_nullable
-                        as String?,
-            searchBy:
-                freezed == searchBy
-                    ? _value.searchBy
-                    : searchBy // ignore: cast_nullable_to_non_nullable
-                        as String?,
-            parentId:
-                freezed == parentId
-                    ? _value.parentId
-                    : parentId // ignore: cast_nullable_to_non_nullable
-                        as String?,
-          )
-          as $Val,
-    );
-  }
+/// Create a copy of PaginationAndFilter
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? limit = null,Object? page = null,Object? sort = freezed,Object? searchByName = freezed,Object? searchBy = freezed,Object? parentId = freezed,}) {
+  return _then(PaginationAndFilter(
+limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
+as int,page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as int,sort: freezed == sort ? _self.sort : sort // ignore: cast_nullable_to_non_nullable
+as String?,searchByName: freezed == searchByName ? _self.searchByName : searchByName // ignore: cast_nullable_to_non_nullable
+as String?,searchBy: freezed == searchBy ? _self.searchBy : searchBy // ignore: cast_nullable_to_non_nullable
+as String?,parentId: freezed == parentId ? _self.parentId : parentId // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [PaginationAndFilter].
+extension PaginationAndFilterPatterns on PaginationAndFilter {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _PaginationAndFilter value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _PaginationAndFilter() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _PaginationAndFilter value)  $default,){
+final _that = this;
+switch (_that) {
+case _PaginationAndFilter():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _PaginationAndFilter value)?  $default,){
+final _that = this;
+switch (_that) {
+case _PaginationAndFilter() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int limit,  int page,  String? sort,  String? searchByName,  String? searchBy,  String? parentId)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _PaginationAndFilter() when $default != null:
+return $default(_that.limit,_that.page,_that.sort,_that.searchByName,_that.searchBy,_that.parentId);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int limit,  int page,  String? sort,  String? searchByName,  String? searchBy,  String? parentId)  $default,) {final _that = this;
+switch (_that) {
+case _PaginationAndFilter():
+return $default(_that.limit,_that.page,_that.sort,_that.searchByName,_that.searchBy,_that.parentId);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int limit,  int page,  String? sort,  String? searchByName,  String? searchBy,  String? parentId)?  $default,) {final _that = this;
+switch (_that) {
+case _PaginationAndFilter() when $default != null:
+return $default(_that.limit,_that.page,_that.sort,_that.searchByName,_that.searchBy,_that.parentId);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$PaginationAndFilterImplCopyWith<$Res>
-    implements $PaginationAndFilterCopyWith<$Res> {
-  factory _$$PaginationAndFilterImplCopyWith(
-    _$PaginationAndFilterImpl value,
-    $Res Function(_$PaginationAndFilterImpl) then,
-  ) = __$$PaginationAndFilterImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({
-    int limit,
-    int page,
-    String? sort,
-    String? searchByName,
-    String? searchBy,
-    String? parentId,
-  });
+
+
+class _PaginationAndFilter extends PaginationAndFilter {
+   _PaginationAndFilter({required this.limit, required this.page, this.sort, this.searchByName, this.searchBy, this.parentId}): super._();
+  
+
+@override final  int limit;
+@override final  int page;
+@override final  String? sort;
+@override final  String? searchByName;
+@override final  String? searchBy;
+@override final  String? parentId;
+
+/// Create a copy of PaginationAndFilter
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$PaginationAndFilterCopyWith<_PaginationAndFilter> get copyWith => __$PaginationAndFilterCopyWithImpl<_PaginationAndFilter>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PaginationAndFilter&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.page, page) || other.page == page)&&(identical(other.sort, sort) || other.sort == sort)&&(identical(other.searchByName, searchByName) || other.searchByName == searchByName)&&(identical(other.searchBy, searchBy) || other.searchBy == searchBy)&&(identical(other.parentId, parentId) || other.parentId == parentId));
 }
 
-/// @nodoc
-class __$$PaginationAndFilterImplCopyWithImpl<$Res>
-    extends _$PaginationAndFilterCopyWithImpl<$Res, _$PaginationAndFilterImpl>
-    implements _$$PaginationAndFilterImplCopyWith<$Res> {
-  __$$PaginationAndFilterImplCopyWithImpl(
-    _$PaginationAndFilterImpl _value,
-    $Res Function(_$PaginationAndFilterImpl) _then,
-  ) : super(_value, _then);
 
-  /// Create a copy of PaginationAndFilter
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? limit = null,
-    Object? page = null,
-    Object? sort = freezed,
-    Object? searchByName = freezed,
-    Object? searchBy = freezed,
-    Object? parentId = freezed,
-  }) {
-    return _then(
-      _$PaginationAndFilterImpl(
-        limit:
-            null == limit
-                ? _value.limit
-                : limit // ignore: cast_nullable_to_non_nullable
-                    as int,
-        page:
-            null == page
-                ? _value.page
-                : page // ignore: cast_nullable_to_non_nullable
-                    as int,
-        sort:
-            freezed == sort
-                ? _value.sort
-                : sort // ignore: cast_nullable_to_non_nullable
-                    as String?,
-        searchByName:
-            freezed == searchByName
-                ? _value.searchByName
-                : searchByName // ignore: cast_nullable_to_non_nullable
-                    as String?,
-        searchBy:
-            freezed == searchBy
-                ? _value.searchBy
-                : searchBy // ignore: cast_nullable_to_non_nullable
-                    as String?,
-        parentId:
-            freezed == parentId
-                ? _value.parentId
-                : parentId // ignore: cast_nullable_to_non_nullable
-                    as String?,
-      ),
-    );
-  }
+@override
+int get hashCode {
+    return Object.hash(runtimeType,limit,page,sort,searchByName,searchBy,parentId);
 }
 
-/// @nodoc
-
-class _$PaginationAndFilterImpl extends _PaginationAndFilter {
-  _$PaginationAndFilterImpl({
-    required this.limit,
-    required this.page,
-    this.sort,
-    this.searchByName,
-    this.searchBy,
-    this.parentId,
-  }) : super._();
-
-  @override
-  final int limit;
-  @override
-  final int page;
-  @override
-  final String? sort;
-  @override
-  final String? searchByName;
-  @override
-  final String? searchBy;
-  @override
-  final String? parentId;
-
-  @override
-  String toString() {
+@override
+String toString() {
     return 'PaginationAndFilter(limit: $limit, page: $page, sort: $sort, searchByName: $searchByName, searchBy: $searchBy, parentId: $parentId)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$PaginationAndFilterImpl &&
-            (identical(other.limit, limit) || other.limit == limit) &&
-            (identical(other.page, page) || other.page == page) &&
-            (identical(other.sort, sort) || other.sort == sort) &&
-            (identical(other.searchByName, searchByName) ||
-                other.searchByName == searchByName) &&
-            (identical(other.searchBy, searchBy) ||
-                other.searchBy == searchBy) &&
-            (identical(other.parentId, parentId) ||
-                other.parentId == parentId));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-    runtimeType,
-    limit,
-    page,
-    sort,
-    searchByName,
-    searchBy,
-    parentId,
-  );
-
-  /// Create a copy of PaginationAndFilter
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$PaginationAndFilterImplCopyWith<_$PaginationAndFilterImpl> get copyWith =>
-      __$$PaginationAndFilterImplCopyWithImpl<_$PaginationAndFilterImpl>(
-        this,
-        _$identity,
-      );
 }
 
-abstract class _PaginationAndFilter extends PaginationAndFilter {
-  factory _PaginationAndFilter({
-    required final int limit,
-    required final int page,
-    final String? sort,
-    final String? searchByName,
-    final String? searchBy,
-    final String? parentId,
-  }) = _$PaginationAndFilterImpl;
-  _PaginationAndFilter._() : super._();
 
-  @override
-  int get limit;
-  @override
-  int get page;
-  @override
-  String? get sort;
-  @override
-  String? get searchByName;
-  @override
-  String? get searchBy;
-  @override
-  String? get parentId;
-
-  /// Create a copy of PaginationAndFilter
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$PaginationAndFilterImplCopyWith<_$PaginationAndFilterImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class _$PaginationAndFilterCopyWith<$Res> implements $PaginationAndFilterCopyWith<$Res> {
+  factory _$PaginationAndFilterCopyWith(_PaginationAndFilter value, $Res Function(_PaginationAndFilter) _then) = __$PaginationAndFilterCopyWithImpl;
+@override @useResult
+$Res call({
+ int limit, int page, String? sort, String? searchByName, String? searchBy, String? parentId
+});
+
+
+
+
+}
+/// @nodoc
+class __$PaginationAndFilterCopyWithImpl<$Res>
+    implements _$PaginationAndFilterCopyWith<$Res> {
+  __$PaginationAndFilterCopyWithImpl(this._self, this._then);
+
+  final _PaginationAndFilter _self;
+  final $Res Function(_PaginationAndFilter) _then;
+
+/// Create a copy of PaginationAndFilter
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? limit = null,Object? page = null,Object? sort = freezed,Object? searchByName = freezed,Object? searchBy = freezed,Object? parentId = freezed,}) {
+  return _then(_PaginationAndFilter(
+limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
+as int,page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as int,sort: freezed == sort ? _self.sort : sort // ignore: cast_nullable_to_non_nullable
+as String?,searchByName: freezed == searchByName ? _self.searchByName : searchByName // ignore: cast_nullable_to_non_nullable
+as String?,searchBy: freezed == searchBy ? _self.searchBy : searchBy // ignore: cast_nullable_to_non_nullable
+as String?,parentId: freezed == parentId ? _self.parentId : parentId // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
+}
+
+
+}
+
+// dart format on

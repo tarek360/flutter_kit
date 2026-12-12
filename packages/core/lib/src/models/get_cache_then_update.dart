@@ -86,10 +86,9 @@ mixin class Cacheable {
     final cacheDate = getCacheDate();
     if (cacheDate != null) {
       final wasAfterMidnightAndBeforeTheSunRise = cacheDate.hour < 5;
-      final duration =
-          wasAfterMidnightAndBeforeTheSunRise
-              ? getMinLifetime()
-              : getMaxLifetime();
+      final duration = wasAfterMidnightAndBeforeTheSunRise
+          ? getMinLifetime()
+          : getMaxLifetime();
       if (cacheDate.add(duration).isBefore(DateTime.now())) {
         return true;
       }

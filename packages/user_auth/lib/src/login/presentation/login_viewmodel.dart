@@ -84,15 +84,14 @@ class LoginViewmodel extends StateNotifier<XFormState<LoginSubmissionState>> {
     final result = await _login(pinCode);
 
     state = result.when(
-      success:
-          (token) => const XFormState.submitted(LoginSubmissionState.success),
-      invalidCode:
-          () => const XFormState.submitted(LoginSubmissionState.invalidCode),
-      expiredCode:
-          () => const XFormState.submitted(LoginSubmissionState.expiredCode),
-      otherError:
-          (error) =>
-              XFormState.error(_networkErrorMessageMapper.transform(error)),
+      success: (token) =>
+          const XFormState.submitted(LoginSubmissionState.success),
+      invalidCode: () =>
+          const XFormState.submitted(LoginSubmissionState.invalidCode),
+      expiredCode: () =>
+          const XFormState.submitted(LoginSubmissionState.expiredCode),
+      otherError: (error) =>
+          XFormState.error(_networkErrorMessageMapper.transform(error)),
     );
   }
 

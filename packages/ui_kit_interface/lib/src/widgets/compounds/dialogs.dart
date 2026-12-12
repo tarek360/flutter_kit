@@ -27,17 +27,16 @@ Future<T?> showFrogDialog<T>(
   return showDialog<T>(
     context: context,
     barrierDismissible: isDismissible,
-    builder:
-        (context) => FrogDialog(
-          body: body,
-          primaryButtonLabel: primaryButtonLabel,
-          onPrimaryButtonPressed: onPrimaryButtonPressed,
-          secondaryButtonLabel: secondaryButtonLabel,
-          onSecondaryButtonPressed: onSecondaryButtonPressed,
-          buttonsVerticalAlign: buttonsVerticalAlign,
-          width: width,
-          padding: padding,
-        ),
+    builder: (context) => FrogDialog(
+      body: body,
+      primaryButtonLabel: primaryButtonLabel,
+      onPrimaryButtonPressed: onPrimaryButtonPressed,
+      secondaryButtonLabel: secondaryButtonLabel,
+      onSecondaryButtonPressed: onSecondaryButtonPressed,
+      buttonsVerticalAlign: buttonsVerticalAlign,
+      width: width,
+      padding: padding,
+    ),
   );
 }
 
@@ -57,19 +56,18 @@ Future<bool?> showFrogConfirmationPopup(
 }) => _showDialog<bool>(
   context: context,
   isDismissible: isDismissible,
-  builder:
-      (context) => FrogConfirmationDialog(
-        title: title,
-        message: message,
-        body: body,
-        positiveButtonLabel: positiveButtonLabel,
-        negativeButtonLabel: negativeButtonLabel,
-        onPositiveButtonPressed: onPositiveButtonPressed,
-        onNegativeButtonPressed: onNegativeButtonPressed,
-        buttonsVerticalAlign: buttonsVerticalAlign ?? true,
-        positiveButtonColor: positiveButtonColor,
-        negativeButtonColor: negativeButtonColor,
-      ),
+  builder: (context) => FrogConfirmationDialog(
+    title: title,
+    message: message,
+    body: body,
+    positiveButtonLabel: positiveButtonLabel,
+    negativeButtonLabel: negativeButtonLabel,
+    onPositiveButtonPressed: onPositiveButtonPressed,
+    onNegativeButtonPressed: onNegativeButtonPressed,
+    buttonsVerticalAlign: buttonsVerticalAlign ?? true,
+    positiveButtonColor: positiveButtonColor,
+    negativeButtonColor: negativeButtonColor,
+  ),
 );
 
 Future<bool?> showFrogInputPopup(
@@ -89,17 +87,16 @@ Future<bool?> showFrogInputPopup(
   return _showDialog<bool>(
     context: context,
     isDismissible: isDismissible,
-    builder:
-        (context) => FrogInputDialog(
-          textEditingController: textEditingController,
-          title: title,
-          message: message,
-          positiveButtonLabel: positiveButtonLabel,
-          negativeButtonLabel: negativeButtonLabel,
-          onPositiveButtonPressed: onPositiveButtonPressed,
-          onNegativeButtonPressed: onNegativeButtonPressed,
-          buttonsVerticalAlign: buttonsVerticalAlign ?? true,
-        ),
+    builder: (context) => FrogInputDialog(
+      textEditingController: textEditingController,
+      title: title,
+      message: message,
+      positiveButtonLabel: positiveButtonLabel,
+      negativeButtonLabel: negativeButtonLabel,
+      onPositiveButtonPressed: onPositiveButtonPressed,
+      onNegativeButtonPressed: onNegativeButtonPressed,
+      buttonsVerticalAlign: buttonsVerticalAlign ?? true,
+    ),
   );
 }
 
@@ -115,15 +112,14 @@ void showFrogInfoPopup(
 }) => _showDialog(
   context: context,
   isDismissible: barrierDismissible,
-  builder:
-      (context) => FrogInfoDialog(
-        title: title,
-        message: message,
-        body: body,
-        positiveButtonLabel: positiveButtonLabel,
-        onPositiveButtonPressed: onPositiveButtonPressed,
-        backgroundColor: backgroundColor,
-      ),
+  builder: (context) => FrogInfoDialog(
+    title: title,
+    message: message,
+    body: body,
+    positiveButtonLabel: positiveButtonLabel,
+    onPositiveButtonPressed: onPositiveButtonPressed,
+    backgroundColor: backgroundColor,
+  ),
 );
 
 Future<T?> _showDialog<T>({
@@ -135,11 +131,10 @@ Future<T?> _showDialog<T>({
   return showDialog<T>(
     context: context,
     barrierDismissible: isDismissible,
-    builder:
-        (context) => WillPopScope(
-          onWillPop: () => Future.value(isDismissible),
-          child: builder(context),
-        ),
+    builder: (context) => WillPopScope(
+      onWillPop: () => Future.value(isDismissible),
+      child: builder(context),
+    ),
   );
 }
 
@@ -255,8 +250,8 @@ class FrogInputDialog extends StatelessWidget {
       ),
       positiveButtonLabel: positiveButtonLabel,
       negativeButtonLabel: negativeButtonLabel,
-      onPositiveButtonPressed:
-          () => onPositiveButtonPressed(textEditingController.text),
+      onPositiveButtonPressed: () =>
+          onPositiveButtonPressed(textEditingController.text),
       onNegativeButtonPressed: onNegativeButtonPressed,
       buttonsVerticalAlign: buttonsVerticalAlign,
     );
@@ -449,33 +444,32 @@ Future<T?> showFrogBottomSheetOverlay<T>({
     isDismissible: isDismissible,
     isScrollControlled: true,
     backgroundColor: FrogTheme.of(context).colors.neutral00,
-    builder:
-        (context) => SafeArea(
-          child: FractionallySizedBox(
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                color: FrogTheme.of(context).colors.neutral00,
-                borderRadius: _sheetBorderRadius,
-              ),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  if (dragBar)
-                    Container(
-                      margin: const EdgeInsets.fromLTRB(0, 8, 0, 4),
-                      width: 28,
-                      height: 3,
-                      decoration: BoxDecoration(
-                        color: FrogTheme.of(context).colors.neutral30,
-                        borderRadius: BorderRadius.circular(2),
-                      ),
-                    ),
-                  builder(context),
-                ],
-              ),
-            ),
+    builder: (context) => SafeArea(
+      child: FractionallySizedBox(
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            color: FrogTheme.of(context).colors.neutral00,
+            borderRadius: _sheetBorderRadius,
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              if (dragBar)
+                Container(
+                  margin: const EdgeInsets.fromLTRB(0, 8, 0, 4),
+                  width: 28,
+                  height: 3,
+                  decoration: BoxDecoration(
+                    color: FrogTheme.of(context).colors.neutral30,
+                    borderRadius: BorderRadius.circular(2),
+                  ),
+                ),
+              builder(context),
+            ],
           ),
         ),
+      ),
+    ),
   );
 }
 
@@ -513,46 +507,44 @@ Future<T?> showFrogSlidingBottomSheet<T>({
     shape: const RoundedRectangleBorder(borderRadius: _sheetBorderRadius),
     isScrollControlled: true,
     backgroundColor: FrogTheme.of(context).colors.neutral00,
-    builder:
-        (context) => DraggableScrollableSheet(
-          expand: false,
-          initialChildSize: initialChildSize,
-          minChildSize: minChildSize,
-          maxChildSize: maxChildSize,
-          builder:
-              (context, scrollController) => Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  if (dragBar)
-                    Container(
-                      margin: const EdgeInsets.fromLTRB(0, 8, 0, 4),
-                      width: 28,
-                      height: 3,
-                      decoration: BoxDecoration(
-                        color: FrogTheme.of(context).colors.neutral30,
-                        borderRadius: BorderRadius.circular(2),
-                      ),
-                    ),
-                  if (appBar != null)
-                    Theme(
-                      data: theme.copyWith(
-                        appBarTheme: theme.appBarTheme.copyWith(
-                          centerTitle: true,
-                          toolbarHeight: 48,
-                        ),
-                      ),
-                      child: appBar,
-                    ),
-                  Expanded(
-                    child: ClipRRect(
-                      borderRadius: _sheetBorderRadius,
-                      child: builder(context, scrollController),
-                    ),
-                  ),
-                  if (footer != null) footer,
-                ],
+    builder: (context) => DraggableScrollableSheet(
+      expand: false,
+      initialChildSize: initialChildSize,
+      minChildSize: minChildSize,
+      maxChildSize: maxChildSize,
+      builder: (context, scrollController) => Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (dragBar)
+            Container(
+              margin: const EdgeInsets.fromLTRB(0, 8, 0, 4),
+              width: 28,
+              height: 3,
+              decoration: BoxDecoration(
+                color: FrogTheme.of(context).colors.neutral30,
+                borderRadius: BorderRadius.circular(2),
               ),
-        ),
+            ),
+          if (appBar != null)
+            Theme(
+              data: theme.copyWith(
+                appBarTheme: theme.appBarTheme.copyWith(
+                  centerTitle: true,
+                  toolbarHeight: 48,
+                ),
+              ),
+              child: appBar,
+            ),
+          Expanded(
+            child: ClipRRect(
+              borderRadius: _sheetBorderRadius,
+              child: builder(context, scrollController),
+            ),
+          ),
+          if (footer != null) footer,
+        ],
+      ),
+    ),
   );
 }
 
@@ -571,18 +563,16 @@ Future<T?> showFrogBottomSheetListOptions<T>({
     return showFrogBottomSheetOverlay<T>(
       context: context,
       dragBar: dragBar,
-      builder:
-          (context) => SafeArea(
-            minimum: const EdgeInsets.only(bottom: 16),
-            child: Column(
-              children:
-                  ListTile.divideTiles(
-                    context: context,
-                    color: divideColor,
-                    tiles: builder(context),
-                  ).toList(),
-            ),
-          ),
+      builder: (context) => SafeArea(
+        minimum: const EdgeInsets.only(bottom: 16),
+        child: Column(
+          children: ListTile.divideTiles(
+            context: context,
+            color: divideColor,
+            tiles: builder(context),
+          ).toList(),
+        ),
+      ),
     );
   }
 
@@ -599,12 +589,11 @@ Future<T?> showFrogBottomSheetListOptions<T>({
               initialScrollOffset: initialScrollOffset ?? 0,
             ),
             child: Column(
-              children:
-                  ListTile.divideTiles(
-                    context: context,
-                    color: divideColor,
-                    tiles: builder(context),
-                  ).toList(),
+              children: ListTile.divideTiles(
+                context: context,
+                color: divideColor,
+                tiles: builder(context),
+              ).toList(),
             ),
           ),
         ),

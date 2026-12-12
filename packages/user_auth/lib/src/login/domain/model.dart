@@ -4,7 +4,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'model.freezed.dart';
 
 @freezed
-class LoginRequest with _$LoginRequest {
+abstract class LoginRequest with _$LoginRequest {
   const factory LoginRequest({required String pinID, required int pinCode}) =
       _LoginRequest;
 
@@ -12,7 +12,7 @@ class LoginRequest with _$LoginRequest {
 }
 
 @freezed
-class LoginResponse with _$LoginResponse {
+sealed class LoginResponse with _$LoginResponse {
   const factory LoginResponse.success({required String token}) =
       _LoginResponseSuccess;
 

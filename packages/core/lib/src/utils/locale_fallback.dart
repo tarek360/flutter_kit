@@ -13,8 +13,9 @@ Locale getLocaleFallback(List<Locale> supportedLocales) {
   }
 
   /// If same language matched with a base locale e.g "ar"
-  final noCountriesLocales =
-      supportedLocales.where((element) => element.countryCode == null).toList();
+  final noCountriesLocales = supportedLocales
+      .where((element) => element.countryCode == null)
+      .toList();
   final baseLanguageMatch = noCountriesLocales.firstWhereOrNull(
     (element) => element.languageCode == locale.languageCode,
   );

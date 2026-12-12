@@ -29,10 +29,9 @@ class LoginRepositoryImpl implements LoginRepository {
               _mapper.transformToLoginRequestEntity(loginRequest).toJson(),
             ),
           ),
-          fromJson:
-              MessageOut(
-                dataFromJson: LoginResponseEntity.fromJson,
-              ).singleFromJson,
+          fromJson: MessageOut(
+            dataFromJson: LoginResponseEntity.fromJson,
+          ).singleFromJson,
         );
 
     return response.when(

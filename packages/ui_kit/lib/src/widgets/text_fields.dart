@@ -112,29 +112,27 @@ class ChatUITextInput extends StatelessWidget {
       buildCounter: counterWidgetBuilder,
       textCapitalization: textCapitalization,
       decoration: InputDecoration(
-        prefixIcon:
-            prefixIcon != null
-                ? GestureDetector(
-                  onTap: onPrefixIconTapped,
-                  child: Padding(
-                    padding: const EdgeInsetsDirectional.only(
-                      start: 12.0,
-                      end: 8,
-                    ),
-                    child: prefixIcon,
+        prefixIcon: prefixIcon != null
+            ? GestureDetector(
+                onTap: onPrefixIconTapped,
+                child: Padding(
+                  padding: const EdgeInsetsDirectional.only(
+                    start: 12.0,
+                    end: 8,
                   ),
-                )
-                : null,
+                  child: prefixIcon,
+                ),
+              )
+            : null,
         isDense: true,
         suffixText: suffixText,
         suffixStyle: frogTheme.textStyles.bodyMedium.copyWith(
           color: frogTheme.colors.neutral70,
         ),
         suffix: suffix,
-        suffixIcon:
-            suffixIcon != null
-                ? Padding(padding: const EdgeInsets.all(8.0), child: suffixIcon)
-                : null,
+        suffixIcon: suffixIcon != null
+            ? Padding(padding: const EdgeInsets.all(8.0), child: suffixIcon)
+            : null,
         suffixIconConstraints: const BoxConstraints(minHeight: 5, minWidth: 5),
         contentPadding: const EdgeInsetsDirectional.only(
           start: 12.0,
@@ -147,8 +145,9 @@ class ChatUITextInput extends StatelessWidget {
         ),
         hintText: hint,
         enabledBorder: error != null ? textInputStyle.errorInputBorder : null,
-        focusedBorder:
-            error != null ? textInputStyle.focusedErrorInputBorder : null,
+        focusedBorder: error != null
+            ? textInputStyle.focusedErrorInputBorder
+            : null,
       ),
     );
 

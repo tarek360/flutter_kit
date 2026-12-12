@@ -94,20 +94,19 @@ class ImageNetwork extends StatelessWidget {
     Widget image;
 
     if (imageUrl != null) {
-      image =
-          _isSvg(imageUrl)
-              ? SvgPicture.network(imageUrl, width: width, height: height)
-              : CachedNetworkImage(
-                imageUrl: imageUrl,
-                width: width,
-                height: height,
-                fit: fit,
-                cacheKey: cacheKey,
-                fadeOutDuration: const Duration(milliseconds: 400),
-                fadeInDuration: const Duration(milliseconds: 300),
-                placeholder: (context, url) => placeholder,
-                errorWidget: (context, url, error) => placeholder,
-              );
+      image = _isSvg(imageUrl)
+          ? SvgPicture.network(imageUrl, width: width, height: height)
+          : CachedNetworkImage(
+              imageUrl: imageUrl,
+              width: width,
+              height: height,
+              fit: fit,
+              cacheKey: cacheKey,
+              fadeOutDuration: const Duration(milliseconds: 400),
+              fadeInDuration: const Duration(milliseconds: 300),
+              placeholder: (context, url) => placeholder,
+              errorWidget: (context, url, error) => placeholder,
+            );
     } else {
       image = placeholder;
     }

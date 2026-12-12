@@ -36,49 +36,49 @@ dependencies:
   calendar_utils:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/calendar_utils
 
   core:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/core
 
   design_system:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/design_system
 
   firebase_packages:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/firebase_packages
 
   social_login:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/social_login
 
   ui_kit:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/ui_kit
 
   ui_kit_interface:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/ui_kit_interface
 
   user_auth:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/user_auth
 
 dev_dependencies:
@@ -88,7 +88,7 @@ dev_dependencies:
   global_lints:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/global_lints
 
 # For information on the generic Dart part of this file, see the

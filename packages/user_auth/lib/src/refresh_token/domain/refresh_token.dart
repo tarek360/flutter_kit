@@ -51,8 +51,9 @@ class RefreshToken {
       final lastRefreshTokenDateTime = DateTime.fromMillisecondsSinceEpoch(
         lastRefreshTokenTimeInt,
       );
-      final secondsSinceLastCall =
-          DateTime.now().difference(lastRefreshTokenDateTime).inSeconds;
+      final secondsSinceLastCall = DateTime.now()
+          .difference(lastRefreshTokenDateTime)
+          .inSeconds;
       return secondsSinceLastCall > _tokenRefreshPeriodDuration.inSeconds;
     }
     return true;

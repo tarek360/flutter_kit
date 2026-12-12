@@ -19,19 +19,18 @@ class _WebViewState extends State<WebView> {
   void initState() {
     super.initState();
     if (_isWebViewWidgetSupported) {
-      controller =
-          WebViewController()
-            ..setJavaScriptMode(JavaScriptMode.disabled)
-            ..setBackgroundColor(const Color(0xfff7f9fc))
-            ..setNavigationDelegate(
-              NavigationDelegate(
-                onProgress: (int progress) {
-                  // Update loading bar.
-                  debugPrint('WebView progress: $progress');
-                },
-              ),
-            )
-            ..loadRequest(Uri.parse(widget.url));
+      controller = WebViewController()
+        ..setJavaScriptMode(JavaScriptMode.disabled)
+        ..setBackgroundColor(const Color(0xfff7f9fc))
+        ..setNavigationDelegate(
+          NavigationDelegate(
+            onProgress: (int progress) {
+              // Update loading bar.
+              debugPrint('WebView progress: $progress');
+            },
+          ),
+        )
+        ..loadRequest(Uri.parse(widget.url));
     }
   }
 

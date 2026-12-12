@@ -12,8 +12,11 @@ abstract class DatesGenerator {
       _getMonthDates(DateTime(current.year, current.month - 1, 1));
 
   static List<DateTime> _getMonthDates(DateTime firstDayOfMonth) {
-    final int monthDays =
-        DateTime(firstDayOfMonth.year, firstDayOfMonth.month + 1, 0).day;
+    final int monthDays = DateTime(
+      firstDayOfMonth.year,
+      firstDayOfMonth.month + 1,
+      0,
+    ).day;
     final List<DateTime> dates = List.generate(monthDays, (index) {
       return DateTime(firstDayOfMonth.year, firstDayOfMonth.month, index + 1);
     });
