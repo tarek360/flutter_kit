@@ -1,1 +1,4 @@
+analyzer:
+  exclude:
+    - build/**
 include: package:global_lints/global_lints.yaml

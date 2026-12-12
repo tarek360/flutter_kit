@@ -134,19 +134,15 @@ class _SimpleAnimationViewState extends State<SimpleAnimationView> {
     return SizedBox(
       width: widget.width,
       height: widget.height,
-      child:
-          riveFile != null
-              ? RiveFileWidget(
-                file: riveFile,
-                painter:
-                    artboard?.stateMachineCount() == 1
-                        ? StateMachinePainter()
-                        : SingleAnimationPainter(
-                          widget.animation ?? 'animation',
-                        ),
-                artboardName: artboardName,
-              )
-              : const SizedBox.shrink(),
+      child: riveFile != null
+          ? RiveFileWidget(
+              file: riveFile,
+              painter: artboard?.stateMachineCount() == 1
+                  ? StateMachinePainter()
+                  : SingleAnimationPainter(widget.animation ?? 'animation'),
+              artboardName: artboardName,
+            )
+          : const SizedBox.shrink(),
     );
   }
 }

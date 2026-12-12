@@ -29,11 +29,10 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
       automaticallyImplyLeading: !exitButton,
       backgroundColor: colors.neutral00,
       centerTitle: true,
-      leading:
-          parentRoute?.canPop == true
-              ? exitButton
-                  ? ExitButton(onPressed: onExitButtonPressed)
-                  : GestureDetector(
+      leading: parentRoute?.canPop == true
+          ? exitButton
+                ? ExitButton(onPressed: onExitButtonPressed)
+                : GestureDetector(
                     behavior: HitTestBehavior.translucent,
                     onTap: Navigator.of(context).maybePop,
                     child: SizedBox(
@@ -48,11 +47,10 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
                       ),
                     ),
                   )
-              : leading,
-      title:
-          title != null
-              ? FrogText.headlineSmall(title!, color: colors.neutral80)
-              : null,
+          : leading,
+      title: title != null
+          ? FrogText.headlineSmall(title!, color: colors.neutral80)
+          : null,
       actions: [if (trailing != null) trailing!],
     );
   }

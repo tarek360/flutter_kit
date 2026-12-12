@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'model.dart';
@@ -9,817 +9,738 @@ part of 'model.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods',
-);
-
 /// @nodoc
 mixin _$GetOneTimePinCodeRequest {
-  String get email => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $GetOneTimePinCodeRequestCopyWith<GetOneTimePinCodeRequest> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get email;
+/// Create a copy of GetOneTimePinCodeRequest
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$GetOneTimePinCodeRequestCopyWith<GetOneTimePinCodeRequest> get copyWith => _$GetOneTimePinCodeRequestCopyWithImpl<GetOneTimePinCodeRequest>(this as GetOneTimePinCodeRequest, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as GetOneTimePinCodeRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GetOneTimePinCodeRequest&&(identical(other.email, _this.email) || other.email == _this.email));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as GetOneTimePinCodeRequest;
+  return Object.hash(runtimeType,_this.email);
+}
+
+@override
+String toString() {
+  final _this = this as GetOneTimePinCodeRequest;
+  return 'GetOneTimePinCodeRequest(email: ${_this.email})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $GetOneTimePinCodeRequestCopyWith<$Res> {
-  factory $GetOneTimePinCodeRequestCopyWith(
-    GetOneTimePinCodeRequest value,
-    $Res Function(GetOneTimePinCodeRequest) then,
-  ) = _$GetOneTimePinCodeRequestCopyWithImpl<$Res, GetOneTimePinCodeRequest>;
-  @useResult
-  $Res call({String email});
-}
+abstract mixin class $GetOneTimePinCodeRequestCopyWith<$Res>  {
+  factory $GetOneTimePinCodeRequestCopyWith(GetOneTimePinCodeRequest value, $Res Function(GetOneTimePinCodeRequest) _then) = _$GetOneTimePinCodeRequestCopyWithImpl;
+@useResult
+$Res call({
+ String email
+});
 
+
+
+
+}
 /// @nodoc
-class _$GetOneTimePinCodeRequestCopyWithImpl<
-  $Res,
-  $Val extends GetOneTimePinCodeRequest
->
+class _$GetOneTimePinCodeRequestCopyWithImpl<$Res>
     implements $GetOneTimePinCodeRequestCopyWith<$Res> {
-  _$GetOneTimePinCodeRequestCopyWithImpl(this._value, this._then);
+  _$GetOneTimePinCodeRequestCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final GetOneTimePinCodeRequest _self;
+  final $Res Function(GetOneTimePinCodeRequest) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? email = null}) {
-    return _then(
-      _value.copyWith(
-            email:
-                null == email
-                    ? _value.email
-                    : email // ignore: cast_nullable_to_non_nullable
-                        as String,
-          )
-          as $Val,
-    );
-  }
+/// Create a copy of GetOneTimePinCodeRequest
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? email = null,}) {
+  return _then(GetOneTimePinCodeRequest(
+email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [GetOneTimePinCodeRequest].
+extension GetOneTimePinCodeRequestPatterns on GetOneTimePinCodeRequest {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _GetOneTimePinCodeRequest value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _GetOneTimePinCodeRequest() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _GetOneTimePinCodeRequest value)  $default,){
+final _that = this;
+switch (_that) {
+case _GetOneTimePinCodeRequest():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _GetOneTimePinCodeRequest value)?  $default,){
+final _that = this;
+switch (_that) {
+case _GetOneTimePinCodeRequest() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String email)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _GetOneTimePinCodeRequest() when $default != null:
+return $default(_that.email);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String email)  $default,) {final _that = this;
+switch (_that) {
+case _GetOneTimePinCodeRequest():
+return $default(_that.email);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String email)?  $default,) {final _that = this;
+switch (_that) {
+case _GetOneTimePinCodeRequest() when $default != null:
+return $default(_that.email);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$_GetOneTimePinCodeRequestCopyWith<$Res>
-    implements $GetOneTimePinCodeRequestCopyWith<$Res> {
-  factory _$$_GetOneTimePinCodeRequestCopyWith(
-    _$_GetOneTimePinCodeRequest value,
-    $Res Function(_$_GetOneTimePinCodeRequest) then,
-  ) = __$$_GetOneTimePinCodeRequestCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String email});
+
+
+class _GetOneTimePinCodeRequest extends GetOneTimePinCodeRequest {
+  const _GetOneTimePinCodeRequest({required this.email}): super._();
+  
+
+@override final  String email;
+
+/// Create a copy of GetOneTimePinCodeRequest
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$GetOneTimePinCodeRequestCopyWith<_GetOneTimePinCodeRequest> get copyWith => __$GetOneTimePinCodeRequestCopyWithImpl<_GetOneTimePinCodeRequest>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GetOneTimePinCodeRequest&&(identical(other.email, email) || other.email == email));
 }
 
-/// @nodoc
-class __$$_GetOneTimePinCodeRequestCopyWithImpl<$Res>
-    extends
-        _$GetOneTimePinCodeRequestCopyWithImpl<
-          $Res,
-          _$_GetOneTimePinCodeRequest
-        >
-    implements _$$_GetOneTimePinCodeRequestCopyWith<$Res> {
-  __$$_GetOneTimePinCodeRequestCopyWithImpl(
-    _$_GetOneTimePinCodeRequest _value,
-    $Res Function(_$_GetOneTimePinCodeRequest) _then,
-  ) : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? email = null}) {
-    return _then(
-      _$_GetOneTimePinCodeRequest(
-        email:
-            null == email
-                ? _value.email
-                : email // ignore: cast_nullable_to_non_nullable
-                    as String,
-      ),
-    );
-  }
+@override
+int get hashCode {
+    return Object.hash(runtimeType,email);
 }
 
-/// @nodoc
-
-class _$_GetOneTimePinCodeRequest extends _GetOneTimePinCodeRequest {
-  const _$_GetOneTimePinCodeRequest({required this.email}) : super._();
-
-  @override
-  final String email;
-
-  @override
-  String toString() {
+@override
+String toString() {
     return 'GetOneTimePinCodeRequest(email: $email)';
-  }
-
-  @override
-  bool operator ==(dynamic other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$_GetOneTimePinCodeRequest &&
-            (identical(other.email, email) || other.email == email));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, email);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$_GetOneTimePinCodeRequestCopyWith<_$_GetOneTimePinCodeRequest>
-  get copyWith =>
-      __$$_GetOneTimePinCodeRequestCopyWithImpl<_$_GetOneTimePinCodeRequest>(
-        this,
-        _$identity,
-      );
 }
 
-abstract class _GetOneTimePinCodeRequest extends GetOneTimePinCodeRequest {
-  const factory _GetOneTimePinCodeRequest({required final String email}) =
-      _$_GetOneTimePinCodeRequest;
-  const _GetOneTimePinCodeRequest._() : super._();
 
-  @override
-  String get email;
-  @override
-  @JsonKey(ignore: true)
-  _$$_GetOneTimePinCodeRequestCopyWith<_$_GetOneTimePinCodeRequest>
-  get copyWith => throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract mixin class _$GetOneTimePinCodeRequestCopyWith<$Res> implements $GetOneTimePinCodeRequestCopyWith<$Res> {
+  factory _$GetOneTimePinCodeRequestCopyWith(_GetOneTimePinCodeRequest value, $Res Function(_GetOneTimePinCodeRequest) _then) = __$GetOneTimePinCodeRequestCopyWithImpl;
+@override @useResult
+$Res call({
+ String email
+});
+
+
+
+
+}
+/// @nodoc
+class __$GetOneTimePinCodeRequestCopyWithImpl<$Res>
+    implements _$GetOneTimePinCodeRequestCopyWith<$Res> {
+  __$GetOneTimePinCodeRequestCopyWithImpl(this._self, this._then);
+
+  final _GetOneTimePinCodeRequest _self;
+  final $Res Function(_GetOneTimePinCodeRequest) _then;
+
+/// Create a copy of GetOneTimePinCodeRequest
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? email = null,}) {
+  return _then(_GetOneTimePinCodeRequest(
+email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
 }
 
 GetOneTimePinCodeResponse _$GetOneTimePinCodeResponseFromJson(
-  Map<String, dynamic> json,
+  Map<String, dynamic> json
 ) {
-  switch (json['runtimeType']) {
-    case 'ok':
-      return GetOneTimePinCodeResponseOk.fromJson(json);
-    case 'blocked':
-      return GetOneTimePinCodeResponseBlocked.fromJson(json);
-    case 'noUser':
-      return GetOneTimePinCodeResponseNoUser.fromJson(json);
-
-    default:
-      throw CheckedFromJsonException(
-        json,
-        'runtimeType',
-        'GetOneTimePinCodeResponse',
-        'Invalid union type "${json['runtimeType']}"!',
-      );
-  }
+        switch (json['runtimeType']) {
+                  case 'ok':
+          return GetOneTimePinCodeResponseOk.fromJson(
+            json
+          );
+                case 'blocked':
+          return GetOneTimePinCodeResponseBlocked.fromJson(
+            json
+          );
+                case 'noUser':
+          return GetOneTimePinCodeResponseNoUser.fromJson(
+            json
+          );
+        
+          default:
+            throw CheckedFromJsonException(
+  json,
+  'runtimeType',
+  'GetOneTimePinCodeResponse',
+  'Invalid union type "${json['runtimeType']}"!'
+);
+        }
+      
 }
 
 /// @nodoc
 mixin _$GetOneTimePinCodeResponse {
-  String get userEmail => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id, int numberOfDigits, String userEmail)
-    ok,
-    required TResult Function(String userEmail) blocked,
-    required TResult Function(String userEmail) noUser,
-  }) => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id, int numberOfDigits, String userEmail)? ok,
-    TResult? Function(String userEmail)? blocked,
-    TResult? Function(String userEmail)? noUser,
-  }) => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id, int numberOfDigits, String userEmail)? ok,
-    TResult Function(String userEmail)? blocked,
-    TResult Function(String userEmail)? noUser,
-    required TResult orElse(),
-  }) => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(GetOneTimePinCodeResponseOk value) ok,
-    required TResult Function(GetOneTimePinCodeResponseBlocked value) blocked,
-    required TResult Function(GetOneTimePinCodeResponseNoUser value) noUser,
-  }) => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(GetOneTimePinCodeResponseOk value)? ok,
-    TResult? Function(GetOneTimePinCodeResponseBlocked value)? blocked,
-    TResult? Function(GetOneTimePinCodeResponseNoUser value)? noUser,
-  }) => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(GetOneTimePinCodeResponseOk value)? ok,
-    TResult Function(GetOneTimePinCodeResponseBlocked value)? blocked,
-    TResult Function(GetOneTimePinCodeResponseNoUser value)? noUser,
-    required TResult orElse(),
-  }) => throw _privateConstructorUsedError;
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $GetOneTimePinCodeResponseCopyWith<GetOneTimePinCodeResponse> get copyWith =>
-      throw _privateConstructorUsedError;
+
+ String get userEmail;
+/// Create a copy of GetOneTimePinCodeResponse
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$GetOneTimePinCodeResponseCopyWith<GetOneTimePinCodeResponse> get copyWith => _$GetOneTimePinCodeResponseCopyWithImpl<GetOneTimePinCodeResponse>(this as GetOneTimePinCodeResponse, _$identity);
+
+  /// Serializes this GetOneTimePinCodeResponse to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as GetOneTimePinCodeResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GetOneTimePinCodeResponse&&(identical(other.userEmail, _this.userEmail) || other.userEmail == _this.userEmail));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+  final _this = this as GetOneTimePinCodeResponse;
+  return Object.hash(runtimeType,_this.userEmail);
+}
+
+@override
+String toString() {
+  final _this = this as GetOneTimePinCodeResponse;
+  return 'GetOneTimePinCodeResponse(userEmail: ${_this.userEmail})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $GetOneTimePinCodeResponseCopyWith<$Res> {
-  factory $GetOneTimePinCodeResponseCopyWith(
-    GetOneTimePinCodeResponse value,
-    $Res Function(GetOneTimePinCodeResponse) then,
-  ) = _$GetOneTimePinCodeResponseCopyWithImpl<$Res, GetOneTimePinCodeResponse>;
-  @useResult
-  $Res call({String userEmail});
-}
+abstract mixin class $GetOneTimePinCodeResponseCopyWith<$Res>  {
+  factory $GetOneTimePinCodeResponseCopyWith(GetOneTimePinCodeResponse value, $Res Function(GetOneTimePinCodeResponse) _then) = _$GetOneTimePinCodeResponseCopyWithImpl;
+@useResult
+$Res call({
+ String userEmail
+});
 
+
+
+
+}
 /// @nodoc
-class _$GetOneTimePinCodeResponseCopyWithImpl<
-  $Res,
-  $Val extends GetOneTimePinCodeResponse
->
+class _$GetOneTimePinCodeResponseCopyWithImpl<$Res>
     implements $GetOneTimePinCodeResponseCopyWith<$Res> {
-  _$GetOneTimePinCodeResponseCopyWithImpl(this._value, this._then);
+  _$GetOneTimePinCodeResponseCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final GetOneTimePinCodeResponse _self;
+  final $Res Function(GetOneTimePinCodeResponse) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? userEmail = null}) {
-    return _then(
-      _value.copyWith(
-            userEmail:
-                null == userEmail
-                    ? _value.userEmail
-                    : userEmail // ignore: cast_nullable_to_non_nullable
-                        as String,
-          )
-          as $Val,
-    );
-  }
+/// Create a copy of GetOneTimePinCodeResponse
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? userEmail = null,}) {
+  return _then(_self.copyWith(
+userEmail: null == userEmail ? _self.userEmail : userEmail // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-/// @nodoc
-abstract class _$$GetOneTimePinCodeResponseOkCopyWith<$Res>
-    implements $GetOneTimePinCodeResponseCopyWith<$Res> {
-  factory _$$GetOneTimePinCodeResponseOkCopyWith(
-    _$GetOneTimePinCodeResponseOk value,
-    $Res Function(_$GetOneTimePinCodeResponseOk) then,
-  ) = __$$GetOneTimePinCodeResponseOkCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String id, int numberOfDigits, String userEmail});
 }
 
-/// @nodoc
-class __$$GetOneTimePinCodeResponseOkCopyWithImpl<$Res>
-    extends
-        _$GetOneTimePinCodeResponseCopyWithImpl<
-          $Res,
-          _$GetOneTimePinCodeResponseOk
-        >
-    implements _$$GetOneTimePinCodeResponseOkCopyWith<$Res> {
-  __$$GetOneTimePinCodeResponseOkCopyWithImpl(
-    _$GetOneTimePinCodeResponseOk _value,
-    $Res Function(_$GetOneTimePinCodeResponseOk) _then,
-  ) : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? numberOfDigits = null,
-    Object? userEmail = null,
-  }) {
-    return _then(
-      _$GetOneTimePinCodeResponseOk(
-        id:
-            null == id
-                ? _value.id
-                : id // ignore: cast_nullable_to_non_nullable
-                    as String,
-        numberOfDigits:
-            null == numberOfDigits
-                ? _value.numberOfDigits
-                : numberOfDigits // ignore: cast_nullable_to_non_nullable
-                    as int,
-        userEmail:
-            null == userEmail
-                ? _value.userEmail
-                : userEmail // ignore: cast_nullable_to_non_nullable
-                    as String,
-      ),
-    );
-  }
+/// Adds pattern-matching-related methods to [GetOneTimePinCodeResponse].
+extension GetOneTimePinCodeResponsePatterns on GetOneTimePinCodeResponse {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( GetOneTimePinCodeResponseOk value)?  ok,TResult Function( GetOneTimePinCodeResponseBlocked value)?  blocked,TResult Function( GetOneTimePinCodeResponseNoUser value)?  noUser,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case GetOneTimePinCodeResponseOk() when ok != null:
+return ok(_that);case GetOneTimePinCodeResponseBlocked() when blocked != null:
+return blocked(_that);case GetOneTimePinCodeResponseNoUser() when noUser != null:
+return noUser(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( GetOneTimePinCodeResponseOk value)  ok,required TResult Function( GetOneTimePinCodeResponseBlocked value)  blocked,required TResult Function( GetOneTimePinCodeResponseNoUser value)  noUser,}){
+final _that = this;
+switch (_that) {
+case GetOneTimePinCodeResponseOk():
+return ok(_that);case GetOneTimePinCodeResponseBlocked():
+return blocked(_that);case GetOneTimePinCodeResponseNoUser():
+return noUser(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( GetOneTimePinCodeResponseOk value)?  ok,TResult? Function( GetOneTimePinCodeResponseBlocked value)?  blocked,TResult? Function( GetOneTimePinCodeResponseNoUser value)?  noUser,}){
+final _that = this;
+switch (_that) {
+case GetOneTimePinCodeResponseOk() when ok != null:
+return ok(_that);case GetOneTimePinCodeResponseBlocked() when blocked != null:
+return blocked(_that);case GetOneTimePinCodeResponseNoUser() when noUser != null:
+return noUser(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String id,  int numberOfDigits,  String userEmail)?  ok,TResult Function( String userEmail)?  blocked,TResult Function( String userEmail)?  noUser,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case GetOneTimePinCodeResponseOk() when ok != null:
+return ok(_that.id,_that.numberOfDigits,_that.userEmail);case GetOneTimePinCodeResponseBlocked() when blocked != null:
+return blocked(_that.userEmail);case GetOneTimePinCodeResponseNoUser() when noUser != null:
+return noUser(_that.userEmail);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String id,  int numberOfDigits,  String userEmail)  ok,required TResult Function( String userEmail)  blocked,required TResult Function( String userEmail)  noUser,}) {final _that = this;
+switch (_that) {
+case GetOneTimePinCodeResponseOk():
+return ok(_that.id,_that.numberOfDigits,_that.userEmail);case GetOneTimePinCodeResponseBlocked():
+return blocked(_that.userEmail);case GetOneTimePinCodeResponseNoUser():
+return noUser(_that.userEmail);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String id,  int numberOfDigits,  String userEmail)?  ok,TResult? Function( String userEmail)?  blocked,TResult? Function( String userEmail)?  noUser,}) {final _that = this;
+switch (_that) {
+case GetOneTimePinCodeResponseOk() when ok != null:
+return ok(_that.id,_that.numberOfDigits,_that.userEmail);case GetOneTimePinCodeResponseBlocked() when blocked != null:
+return blocked(_that.userEmail);case GetOneTimePinCodeResponseNoUser() when noUser != null:
+return noUser(_that.userEmail);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$GetOneTimePinCodeResponseOk extends GetOneTimePinCodeResponseOk {
-  const _$GetOneTimePinCodeResponseOk({
-    required this.id,
-    required this.numberOfDigits,
-    required this.userEmail,
-    final String? $type,
-  }) : $type = $type ?? 'ok',
-       super._();
 
-  factory _$GetOneTimePinCodeResponseOk.fromJson(Map<String, dynamic> json) =>
-      _$$GetOneTimePinCodeResponseOkFromJson(json);
+class GetOneTimePinCodeResponseOk extends GetOneTimePinCodeResponse {
+  const GetOneTimePinCodeResponseOk({required this.id, required this.numberOfDigits, required this.userEmail,  String? $type}): $type = $type ?? 'ok',super._();
+  factory GetOneTimePinCodeResponseOk.fromJson(Map<String, dynamic> json) => _$GetOneTimePinCodeResponseOkFromJson(json);
 
-  @override
-  final String id;
-  @override
-  final int numberOfDigits;
-  @override
-  final String userEmail;
+ final  String id;
+ final  int numberOfDigits;
+@override final  String userEmail;
 
-  @JsonKey(name: 'runtimeType')
-  final String $type;
+@JsonKey(name: 'runtimeType')
+final String $type;
 
-  @override
-  String toString() {
+
+/// Create a copy of GetOneTimePinCodeResponse
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$GetOneTimePinCodeResponseOkCopyWith<GetOneTimePinCodeResponseOk> get copyWith => _$GetOneTimePinCodeResponseOkCopyWithImpl<GetOneTimePinCodeResponseOk>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$GetOneTimePinCodeResponseOkToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is GetOneTimePinCodeResponseOk&&(identical(other.id, id) || other.id == id)&&(identical(other.numberOfDigits, numberOfDigits) || other.numberOfDigits == numberOfDigits)&&(identical(other.userEmail, userEmail) || other.userEmail == userEmail));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+    return Object.hash(runtimeType,id,numberOfDigits,userEmail);
+}
+
+@override
+String toString() {
     return 'GetOneTimePinCodeResponse.ok(id: $id, numberOfDigits: $numberOfDigits, userEmail: $userEmail)';
-  }
-
-  @override
-  bool operator ==(dynamic other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$GetOneTimePinCodeResponseOk &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.numberOfDigits, numberOfDigits) ||
-                other.numberOfDigits == numberOfDigits) &&
-            (identical(other.userEmail, userEmail) ||
-                other.userEmail == userEmail));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(runtimeType, id, numberOfDigits, userEmail);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$GetOneTimePinCodeResponseOkCopyWith<_$GetOneTimePinCodeResponseOk>
-  get copyWith => __$$GetOneTimePinCodeResponseOkCopyWithImpl<
-    _$GetOneTimePinCodeResponseOk
-  >(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id, int numberOfDigits, String userEmail)
-    ok,
-    required TResult Function(String userEmail) blocked,
-    required TResult Function(String userEmail) noUser,
-  }) {
-    return ok(id, numberOfDigits, userEmail);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id, int numberOfDigits, String userEmail)? ok,
-    TResult? Function(String userEmail)? blocked,
-    TResult? Function(String userEmail)? noUser,
-  }) {
-    return ok?.call(id, numberOfDigits, userEmail);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id, int numberOfDigits, String userEmail)? ok,
-    TResult Function(String userEmail)? blocked,
-    TResult Function(String userEmail)? noUser,
-    required TResult orElse(),
-  }) {
-    if (ok != null) {
-      return ok(id, numberOfDigits, userEmail);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(GetOneTimePinCodeResponseOk value) ok,
-    required TResult Function(GetOneTimePinCodeResponseBlocked value) blocked,
-    required TResult Function(GetOneTimePinCodeResponseNoUser value) noUser,
-  }) {
-    return ok(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(GetOneTimePinCodeResponseOk value)? ok,
-    TResult? Function(GetOneTimePinCodeResponseBlocked value)? blocked,
-    TResult? Function(GetOneTimePinCodeResponseNoUser value)? noUser,
-  }) {
-    return ok?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(GetOneTimePinCodeResponseOk value)? ok,
-    TResult Function(GetOneTimePinCodeResponseBlocked value)? blocked,
-    TResult Function(GetOneTimePinCodeResponseNoUser value)? noUser,
-    required TResult orElse(),
-  }) {
-    if (ok != null) {
-      return ok(this);
-    }
-    return orElse();
-  }
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$GetOneTimePinCodeResponseOkToJson(this);
-  }
 }
 
-abstract class GetOneTimePinCodeResponseOk extends GetOneTimePinCodeResponse {
-  const factory GetOneTimePinCodeResponseOk({
-    required final String id,
-    required final int numberOfDigits,
-    required final String userEmail,
-  }) = _$GetOneTimePinCodeResponseOk;
-  const GetOneTimePinCodeResponseOk._() : super._();
 
-  factory GetOneTimePinCodeResponseOk.fromJson(Map<String, dynamic> json) =
-      _$GetOneTimePinCodeResponseOk.fromJson;
-
-  String get id;
-  int get numberOfDigits;
-  @override
-  String get userEmail;
-  @override
-  @JsonKey(ignore: true)
-  _$$GetOneTimePinCodeResponseOkCopyWith<_$GetOneTimePinCodeResponseOk>
-  get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$GetOneTimePinCodeResponseBlockedCopyWith<$Res>
-    implements $GetOneTimePinCodeResponseCopyWith<$Res> {
-  factory _$$GetOneTimePinCodeResponseBlockedCopyWith(
-    _$GetOneTimePinCodeResponseBlocked value,
-    $Res Function(_$GetOneTimePinCodeResponseBlocked) then,
-  ) = __$$GetOneTimePinCodeResponseBlockedCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String userEmail});
+abstract mixin class $GetOneTimePinCodeResponseOkCopyWith<$Res> implements $GetOneTimePinCodeResponseCopyWith<$Res> {
+  factory $GetOneTimePinCodeResponseOkCopyWith(GetOneTimePinCodeResponseOk value, $Res Function(GetOneTimePinCodeResponseOk) _then) = _$GetOneTimePinCodeResponseOkCopyWithImpl;
+@override @useResult
+$Res call({
+ String id, int numberOfDigits, String userEmail
+});
+
+
+
+
+}
+/// @nodoc
+class _$GetOneTimePinCodeResponseOkCopyWithImpl<$Res>
+    implements $GetOneTimePinCodeResponseOkCopyWith<$Res> {
+  _$GetOneTimePinCodeResponseOkCopyWithImpl(this._self, this._then);
+
+  final GetOneTimePinCodeResponseOk _self;
+  final $Res Function(GetOneTimePinCodeResponseOk) _then;
+
+/// Create a copy of GetOneTimePinCodeResponse
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? numberOfDigits = null,Object? userEmail = null,}) {
+  return _then(GetOneTimePinCodeResponseOk(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,numberOfDigits: null == numberOfDigits ? _self.numberOfDigits : numberOfDigits // ignore: cast_nullable_to_non_nullable
+as int,userEmail: null == userEmail ? _self.userEmail : userEmail // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-/// @nodoc
-class __$$GetOneTimePinCodeResponseBlockedCopyWithImpl<$Res>
-    extends
-        _$GetOneTimePinCodeResponseCopyWithImpl<
-          $Res,
-          _$GetOneTimePinCodeResponseBlocked
-        >
-    implements _$$GetOneTimePinCodeResponseBlockedCopyWith<$Res> {
-  __$$GetOneTimePinCodeResponseBlockedCopyWithImpl(
-    _$GetOneTimePinCodeResponseBlocked _value,
-    $Res Function(_$GetOneTimePinCodeResponseBlocked) _then,
-  ) : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? userEmail = null}) {
-    return _then(
-      _$GetOneTimePinCodeResponseBlocked(
-        userEmail:
-            null == userEmail
-                ? _value.userEmail
-                : userEmail // ignore: cast_nullable_to_non_nullable
-                    as String,
-      ),
-    );
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$GetOneTimePinCodeResponseBlocked
-    extends GetOneTimePinCodeResponseBlocked {
-  const _$GetOneTimePinCodeResponseBlocked({
-    required this.userEmail,
-    final String? $type,
-  }) : $type = $type ?? 'blocked',
-       super._();
 
-  factory _$GetOneTimePinCodeResponseBlocked.fromJson(
-    Map<String, dynamic> json,
-  ) => _$$GetOneTimePinCodeResponseBlockedFromJson(json);
+class GetOneTimePinCodeResponseBlocked extends GetOneTimePinCodeResponse {
+  const GetOneTimePinCodeResponseBlocked({required this.userEmail,  String? $type}): $type = $type ?? 'blocked',super._();
+  factory GetOneTimePinCodeResponseBlocked.fromJson(Map<String, dynamic> json) => _$GetOneTimePinCodeResponseBlockedFromJson(json);
 
-  @override
-  final String userEmail;
+@override final  String userEmail;
 
-  @JsonKey(name: 'runtimeType')
-  final String $type;
+@JsonKey(name: 'runtimeType')
+final String $type;
 
-  @override
-  String toString() {
+
+/// Create a copy of GetOneTimePinCodeResponse
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$GetOneTimePinCodeResponseBlockedCopyWith<GetOneTimePinCodeResponseBlocked> get copyWith => _$GetOneTimePinCodeResponseBlockedCopyWithImpl<GetOneTimePinCodeResponseBlocked>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$GetOneTimePinCodeResponseBlockedToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is GetOneTimePinCodeResponseBlocked&&(identical(other.userEmail, userEmail) || other.userEmail == userEmail));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+    return Object.hash(runtimeType,userEmail);
+}
+
+@override
+String toString() {
     return 'GetOneTimePinCodeResponse.blocked(userEmail: $userEmail)';
-  }
-
-  @override
-  bool operator ==(dynamic other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$GetOneTimePinCodeResponseBlocked &&
-            (identical(other.userEmail, userEmail) ||
-                other.userEmail == userEmail));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(runtimeType, userEmail);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$GetOneTimePinCodeResponseBlockedCopyWith<
-    _$GetOneTimePinCodeResponseBlocked
-  >
-  get copyWith => __$$GetOneTimePinCodeResponseBlockedCopyWithImpl<
-    _$GetOneTimePinCodeResponseBlocked
-  >(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id, int numberOfDigits, String userEmail)
-    ok,
-    required TResult Function(String userEmail) blocked,
-    required TResult Function(String userEmail) noUser,
-  }) {
-    return blocked(userEmail);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id, int numberOfDigits, String userEmail)? ok,
-    TResult? Function(String userEmail)? blocked,
-    TResult? Function(String userEmail)? noUser,
-  }) {
-    return blocked?.call(userEmail);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id, int numberOfDigits, String userEmail)? ok,
-    TResult Function(String userEmail)? blocked,
-    TResult Function(String userEmail)? noUser,
-    required TResult orElse(),
-  }) {
-    if (blocked != null) {
-      return blocked(userEmail);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(GetOneTimePinCodeResponseOk value) ok,
-    required TResult Function(GetOneTimePinCodeResponseBlocked value) blocked,
-    required TResult Function(GetOneTimePinCodeResponseNoUser value) noUser,
-  }) {
-    return blocked(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(GetOneTimePinCodeResponseOk value)? ok,
-    TResult? Function(GetOneTimePinCodeResponseBlocked value)? blocked,
-    TResult? Function(GetOneTimePinCodeResponseNoUser value)? noUser,
-  }) {
-    return blocked?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(GetOneTimePinCodeResponseOk value)? ok,
-    TResult Function(GetOneTimePinCodeResponseBlocked value)? blocked,
-    TResult Function(GetOneTimePinCodeResponseNoUser value)? noUser,
-    required TResult orElse(),
-  }) {
-    if (blocked != null) {
-      return blocked(this);
-    }
-    return orElse();
-  }
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$GetOneTimePinCodeResponseBlockedToJson(this);
-  }
 }
 
-abstract class GetOneTimePinCodeResponseBlocked
-    extends GetOneTimePinCodeResponse {
-  const factory GetOneTimePinCodeResponseBlocked({
-    required final String userEmail,
-  }) = _$GetOneTimePinCodeResponseBlocked;
-  const GetOneTimePinCodeResponseBlocked._() : super._();
 
-  factory GetOneTimePinCodeResponseBlocked.fromJson(Map<String, dynamic> json) =
-      _$GetOneTimePinCodeResponseBlocked.fromJson;
-
-  @override
-  String get userEmail;
-  @override
-  @JsonKey(ignore: true)
-  _$$GetOneTimePinCodeResponseBlockedCopyWith<
-    _$GetOneTimePinCodeResponseBlocked
-  >
-  get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$GetOneTimePinCodeResponseNoUserCopyWith<$Res>
-    implements $GetOneTimePinCodeResponseCopyWith<$Res> {
-  factory _$$GetOneTimePinCodeResponseNoUserCopyWith(
-    _$GetOneTimePinCodeResponseNoUser value,
-    $Res Function(_$GetOneTimePinCodeResponseNoUser) then,
-  ) = __$$GetOneTimePinCodeResponseNoUserCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String userEmail});
+abstract mixin class $GetOneTimePinCodeResponseBlockedCopyWith<$Res> implements $GetOneTimePinCodeResponseCopyWith<$Res> {
+  factory $GetOneTimePinCodeResponseBlockedCopyWith(GetOneTimePinCodeResponseBlocked value, $Res Function(GetOneTimePinCodeResponseBlocked) _then) = _$GetOneTimePinCodeResponseBlockedCopyWithImpl;
+@override @useResult
+$Res call({
+ String userEmail
+});
+
+
+
+
+}
+/// @nodoc
+class _$GetOneTimePinCodeResponseBlockedCopyWithImpl<$Res>
+    implements $GetOneTimePinCodeResponseBlockedCopyWith<$Res> {
+  _$GetOneTimePinCodeResponseBlockedCopyWithImpl(this._self, this._then);
+
+  final GetOneTimePinCodeResponseBlocked _self;
+  final $Res Function(GetOneTimePinCodeResponseBlocked) _then;
+
+/// Create a copy of GetOneTimePinCodeResponse
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? userEmail = null,}) {
+  return _then(GetOneTimePinCodeResponseBlocked(
+userEmail: null == userEmail ? _self.userEmail : userEmail // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-/// @nodoc
-class __$$GetOneTimePinCodeResponseNoUserCopyWithImpl<$Res>
-    extends
-        _$GetOneTimePinCodeResponseCopyWithImpl<
-          $Res,
-          _$GetOneTimePinCodeResponseNoUser
-        >
-    implements _$$GetOneTimePinCodeResponseNoUserCopyWith<$Res> {
-  __$$GetOneTimePinCodeResponseNoUserCopyWithImpl(
-    _$GetOneTimePinCodeResponseNoUser _value,
-    $Res Function(_$GetOneTimePinCodeResponseNoUser) _then,
-  ) : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? userEmail = null}) {
-    return _then(
-      _$GetOneTimePinCodeResponseNoUser(
-        userEmail:
-            null == userEmail
-                ? _value.userEmail
-                : userEmail // ignore: cast_nullable_to_non_nullable
-                    as String,
-      ),
-    );
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$GetOneTimePinCodeResponseNoUser
-    extends GetOneTimePinCodeResponseNoUser {
-  const _$GetOneTimePinCodeResponseNoUser({
-    required this.userEmail,
-    final String? $type,
-  }) : $type = $type ?? 'noUser',
-       super._();
 
-  factory _$GetOneTimePinCodeResponseNoUser.fromJson(
-    Map<String, dynamic> json,
-  ) => _$$GetOneTimePinCodeResponseNoUserFromJson(json);
+class GetOneTimePinCodeResponseNoUser extends GetOneTimePinCodeResponse {
+  const GetOneTimePinCodeResponseNoUser({required this.userEmail,  String? $type}): $type = $type ?? 'noUser',super._();
+  factory GetOneTimePinCodeResponseNoUser.fromJson(Map<String, dynamic> json) => _$GetOneTimePinCodeResponseNoUserFromJson(json);
 
-  @override
-  final String userEmail;
+@override final  String userEmail;
 
-  @JsonKey(name: 'runtimeType')
-  final String $type;
+@JsonKey(name: 'runtimeType')
+final String $type;
 
-  @override
-  String toString() {
+
+/// Create a copy of GetOneTimePinCodeResponse
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$GetOneTimePinCodeResponseNoUserCopyWith<GetOneTimePinCodeResponseNoUser> get copyWith => _$GetOneTimePinCodeResponseNoUserCopyWithImpl<GetOneTimePinCodeResponseNoUser>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$GetOneTimePinCodeResponseNoUserToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is GetOneTimePinCodeResponseNoUser&&(identical(other.userEmail, userEmail) || other.userEmail == userEmail));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+    return Object.hash(runtimeType,userEmail);
+}
+
+@override
+String toString() {
     return 'GetOneTimePinCodeResponse.noUser(userEmail: $userEmail)';
-  }
-
-  @override
-  bool operator ==(dynamic other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$GetOneTimePinCodeResponseNoUser &&
-            (identical(other.userEmail, userEmail) ||
-                other.userEmail == userEmail));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(runtimeType, userEmail);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$GetOneTimePinCodeResponseNoUserCopyWith<_$GetOneTimePinCodeResponseNoUser>
-  get copyWith => __$$GetOneTimePinCodeResponseNoUserCopyWithImpl<
-    _$GetOneTimePinCodeResponseNoUser
-  >(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id, int numberOfDigits, String userEmail)
-    ok,
-    required TResult Function(String userEmail) blocked,
-    required TResult Function(String userEmail) noUser,
-  }) {
-    return noUser(userEmail);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id, int numberOfDigits, String userEmail)? ok,
-    TResult? Function(String userEmail)? blocked,
-    TResult? Function(String userEmail)? noUser,
-  }) {
-    return noUser?.call(userEmail);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id, int numberOfDigits, String userEmail)? ok,
-    TResult Function(String userEmail)? blocked,
-    TResult Function(String userEmail)? noUser,
-    required TResult orElse(),
-  }) {
-    if (noUser != null) {
-      return noUser(userEmail);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(GetOneTimePinCodeResponseOk value) ok,
-    required TResult Function(GetOneTimePinCodeResponseBlocked value) blocked,
-    required TResult Function(GetOneTimePinCodeResponseNoUser value) noUser,
-  }) {
-    return noUser(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(GetOneTimePinCodeResponseOk value)? ok,
-    TResult? Function(GetOneTimePinCodeResponseBlocked value)? blocked,
-    TResult? Function(GetOneTimePinCodeResponseNoUser value)? noUser,
-  }) {
-    return noUser?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(GetOneTimePinCodeResponseOk value)? ok,
-    TResult Function(GetOneTimePinCodeResponseBlocked value)? blocked,
-    TResult Function(GetOneTimePinCodeResponseNoUser value)? noUser,
-    required TResult orElse(),
-  }) {
-    if (noUser != null) {
-      return noUser(this);
-    }
-    return orElse();
-  }
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$GetOneTimePinCodeResponseNoUserToJson(this);
-  }
 }
 
-abstract class GetOneTimePinCodeResponseNoUser
-    extends GetOneTimePinCodeResponse {
-  const factory GetOneTimePinCodeResponseNoUser({
-    required final String userEmail,
-  }) = _$GetOneTimePinCodeResponseNoUser;
-  const GetOneTimePinCodeResponseNoUser._() : super._();
 
-  factory GetOneTimePinCodeResponseNoUser.fromJson(Map<String, dynamic> json) =
-      _$GetOneTimePinCodeResponseNoUser.fromJson;
-
-  @override
-  String get userEmail;
-  @override
-  @JsonKey(ignore: true)
-  _$$GetOneTimePinCodeResponseNoUserCopyWith<_$GetOneTimePinCodeResponseNoUser>
-  get copyWith => throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class $GetOneTimePinCodeResponseNoUserCopyWith<$Res> implements $GetOneTimePinCodeResponseCopyWith<$Res> {
+  factory $GetOneTimePinCodeResponseNoUserCopyWith(GetOneTimePinCodeResponseNoUser value, $Res Function(GetOneTimePinCodeResponseNoUser) _then) = _$GetOneTimePinCodeResponseNoUserCopyWithImpl;
+@override @useResult
+$Res call({
+ String userEmail
+});
+
+
+
+
+}
+/// @nodoc
+class _$GetOneTimePinCodeResponseNoUserCopyWithImpl<$Res>
+    implements $GetOneTimePinCodeResponseNoUserCopyWith<$Res> {
+  _$GetOneTimePinCodeResponseNoUserCopyWithImpl(this._self, this._then);
+
+  final GetOneTimePinCodeResponseNoUser _self;
+  final $Res Function(GetOneTimePinCodeResponseNoUser) _then;
+
+/// Create a copy of GetOneTimePinCodeResponse
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? userEmail = null,}) {
+  return _then(GetOneTimePinCodeResponseNoUser(
+userEmail: null == userEmail ? _self.userEmail : userEmail // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+// dart format on

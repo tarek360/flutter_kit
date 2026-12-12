@@ -4,7 +4,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'x_state.freezed.dart';
 
 @freezed
-class XState<T> with _$XState<T> {
+sealed class XState<T> with _$XState<T> {
   const XState._();
 
   const factory XState.initial(T data) = _initial<T>;
@@ -58,7 +58,7 @@ class XState<T> with _$XState<T> {
 
 @Deprecated('Use "FormStatus" instead')
 @freezed
-class XFormState<T> with _$XFormState<T> {
+sealed class XFormState<T> with _$XFormState<T> {
   @Deprecated('Use "FormStatus" instead')
   const XFormState._();
 
@@ -91,7 +91,7 @@ class XFormState<T> with _$XFormState<T> {
 }
 
 @freezed
-class RemoteObjectState<T> with _$RemoteObjectState<T> {
+sealed class RemoteObjectState<T> with _$RemoteObjectState<T> {
   const RemoteObjectState._();
 
   const factory RemoteObjectState.loading() = _RemoteObjectLoading;
@@ -121,7 +121,7 @@ class RemoteObjectState<T> with _$RemoteObjectState<T> {
 }
 
 @freezed
-class ErrorModel with _$ErrorModel {
+abstract class ErrorModel with _$ErrorModel {
   const factory ErrorModel({
     required String message,
     required ResultErrorType resultErrorType,
@@ -193,7 +193,7 @@ enum FormStatusType {
 }
 
 @freezed
-class FormStatus<T, F> with _$FormStatus<T, F> {
+abstract class FormStatus<T, F> with _$FormStatus<T, F> {
   const factory FormStatus({
     required T data,
     required FormStatusType status,

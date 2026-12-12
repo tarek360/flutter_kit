@@ -5,7 +5,7 @@ part 'model.freezed.dart';
 part 'model.g.dart';
 
 @freezed
-class GetOneTimePinCodeRequest with _$GetOneTimePinCodeRequest {
+abstract class GetOneTimePinCodeRequest with _$GetOneTimePinCodeRequest {
   const factory GetOneTimePinCodeRequest({required String email}) =
       _GetOneTimePinCodeRequest;
 
@@ -13,7 +13,8 @@ class GetOneTimePinCodeRequest with _$GetOneTimePinCodeRequest {
 }
 
 @freezed
-class GetOneTimePinCodeResponse with _$GetOneTimePinCodeResponse, Cacheable {
+abstract class GetOneTimePinCodeResponse
+    with _$GetOneTimePinCodeResponse, Cacheable {
   const factory GetOneTimePinCodeResponse.ok({
     required String id,
     required int numberOfDigits,

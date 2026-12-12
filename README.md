@@ -25,7 +25,7 @@ dependencies:
   core:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/core
 ```
 

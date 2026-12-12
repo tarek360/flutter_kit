@@ -40,21 +40,19 @@ class ContextPopup<T> extends StatelessWidget {
     String? barrierLabel,
     bool useRootNavigator = true,
   }) async {
-    final result = await Navigator.of(
-      context,
-      rootNavigator: useRootNavigator,
-    ).push<T>(
-      _ContextPopupRoute<T>(
-        popupSize: popupSize,
-        popupShape: popupShape,
-        childContext: context,
-        builder: builder,
-        dismissible: barrierDismissible,
-        barrierLabel:
-            barrierLabel ??
-            MaterialLocalizations.of(context).modalBarrierDismissLabel,
-      ),
-    );
+    final result = await Navigator.of(context, rootNavigator: useRootNavigator)
+        .push<T>(
+          _ContextPopupRoute<T>(
+            popupSize: popupSize,
+            popupShape: popupShape,
+            childContext: context,
+            builder: builder,
+            dismissible: barrierDismissible,
+            barrierLabel:
+                barrierLabel ??
+                MaterialLocalizations.of(context).modalBarrierDismissLabel,
+          ),
+        );
 
     onPop?.call(result);
   }

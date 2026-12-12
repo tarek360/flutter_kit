@@ -19,15 +19,13 @@ class GetOneTimePinCodeRepositoryImpl implements GetOneTimePinCodeRepository {
     response = await _network.request(
       request: NetworkRequest.post(
         endpoint: '/v1/user/pin',
-        body:
-            _mapper
-                .transformToGetOneTimePinCodeRequestEntity(requestInfo)
-                .toJson(),
+        body: _mapper
+            .transformToGetOneTimePinCodeRequestEntity(requestInfo)
+            .toJson(),
       ),
-      fromJson:
-          MessageOut(
-            dataFromJson: GetOneTimePinCodeResponseEntity.fromJson,
-          ).singleFromJson,
+      fromJson: MessageOut(
+        dataFromJson: GetOneTimePinCodeResponseEntity.fromJson,
+      ).singleFromJson,
     );
 
     return response.when(

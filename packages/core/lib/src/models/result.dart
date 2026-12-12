@@ -83,7 +83,7 @@ extension NetworkErrorTypeExtension on NetworkErrorType {
 }
 
 @freezed
-class Result<T, R> with _$Result<T, R> {
+sealed class Result<T, R> with _$Result<T, R> {
   const Result._();
 
   const factory Result.success(T data) = _success<T, R>;

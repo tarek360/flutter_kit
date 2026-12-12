@@ -1,7 +1,7 @@
 library design_system;
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
+import 'package:flutter/services.dart' hide TextInputStyle;
 
 import 'src/widgets/dots_indicator.dart';
 import 'src/widgets/text_field_theme.dart';
@@ -52,8 +52,9 @@ class ChatUIKit extends UIKitComponents {
     FrogColorScheme colors,
   ) => SystemUiOverlayStyle(
     statusBarColor: colors.transparent,
-    statusBarIconBrightness:
-        brightness == Brightness.light ? Brightness.dark : Brightness.light,
+    statusBarIconBrightness: brightness == Brightness.light
+        ? Brightness.dark
+        : Brightness.light,
     systemNavigationBarColor: colors.neutral00,
     systemNavigationBarDividerColor: colors.neutral00,
     systemNavigationBarContrastEnforced: true,

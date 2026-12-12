@@ -1,10 +1,10 @@
 name: core
 description: App resources.
-version: 0.0.11
+version: 0.0.12
 publish_to: none
 
 environment:
-  sdk: '>=3.7.0 <4.0.0'
+  sdk: '>=3.12.0 <4.0.0'
   flutter: '>=3.3.0'
 
 dependencies:
@@ -12,24 +12,24 @@ dependencies:
     sdk: flutter
 
   freezed_annotation: ^3.1.0
-  json_annotation: ^4.9.0
-  shared_preferences: ^2.5.4
-  flutter_secure_storage: ^10.0.0
-  flutter_riverpod: ^3.2.0
-  riverpod_annotation: ^4.0.1
-  device_info_plus: '>=11.5.0 <12.4.0'
-  package_info_plus: ^9.0.0
-  logger: ^2.6.2
-  flutter_cache_manager: ^3.4.1
+  json_annotation: ^4.12.0
+  shared_preferences: ^2.5.6
+  flutter_secure_storage: ^10.3.4 # 11.x can't read data last written by 9.x; ship an app release with 10.x first
+  flutter_riverpod: ^3.5.0
+  riverpod_annotation: ^4.0.8
+  device_info_plus: ^13.3.0
+  package_info_plus: ^10.2.2
+  logger: ^2.8.0
+  flutter_cache_manager: ^3.6.0
   network:
     git:
       url: https://github.com/tarek360/flutter_networking
-      ref: 0.1.12
+      ref: 0.1.13
 
-  firebase_core: ^4.4.0
-  firebase_crashlytics: ^5.0.7
+  firebase_core: ^5.2.0
+  firebase_crashlytics: ^6.1.0
 
-  flutter_timezone: ^5.0.1
+  flutter_timezone: ^5.1.1
 
 dev_dependencies:
   flutter_test:
@@ -37,12 +37,12 @@ dev_dependencies:
   global_lints:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.11
+      ref: 0.0.12
       path: packages/global_lints
 
-  build_runner: ^2.10.5
-  freezed: ^3.2.4
-  json_serializable: ^6.11.4
-  riverpod_generator: ^4.0.2
+  build_runner: ^2.16.0
+  freezed: ^4.0.3
+  json_serializable: ^6.15.2
+  riverpod_generator: ^4.0.10
 
 flutter:

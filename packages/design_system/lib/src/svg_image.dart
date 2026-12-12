@@ -72,13 +72,12 @@ class SvgImage extends StatelessWidget {
   Widget build(BuildContext context) {
     switch (_type) {
       case _SvgImageType.asset:
-        final String fileName =
-            image!.lightAndDark
-                ? switch (FrogTheme.of(context).brightness) {
-                  Brightness.dark => '${image!.name}_dark',
-                  Brightness.light => '${image!.name}_light',
-                }
-                : image!.name;
+        final String fileName = image!.lightAndDark
+            ? switch (FrogTheme.of(context).brightness) {
+                Brightness.dark => '${image!.name}_dark',
+                Brightness.light => '${image!.name}_light',
+              }
+            : image!.name;
 
         return SvgPicture.asset(
           'assets/svg/$fileName.svg',

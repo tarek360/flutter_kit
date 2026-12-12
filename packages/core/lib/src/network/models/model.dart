@@ -34,10 +34,9 @@ class MessageOut<T> {
   MessageOut({required this.dataFromJson});
 
   MessageOut<T> listFromJson(Map<String, dynamic> json) {
-    _items =
-        (json['Data'] as List<dynamic>)
-            .map((e) => dataFromJson.call(e as Map<String, dynamic>))
-            .toList();
+    _items = (json['Data'] as List<dynamic>)
+        .map((e) => dataFromJson.call(e as Map<String, dynamic>))
+        .toList();
     final metadata = json['Metadata'];
     if (metadata != null) {
       _paginationMetadata = MessageOutPaginationMetadata.fromJson(
@@ -86,7 +85,8 @@ class MessageOutError {
 }
 
 @freezed
-class MessageOutPaginationMetadata with _$MessageOutPaginationMetadata {
+abstract class MessageOutPaginationMetadata
+    with _$MessageOutPaginationMetadata {
   factory MessageOutPaginationMetadata({
     @JsonKey(name: 'TotalPages') @Default(1) int totalPages,
   }) = _MessageOutPaginationMetadata;
@@ -96,7 +96,7 @@ class MessageOutPaginationMetadata with _$MessageOutPaginationMetadata {
 }
 
 @freezed
-class PaginationAndFilter with _$PaginationAndFilter {
+abstract class PaginationAndFilter with _$PaginationAndFilter {
   factory PaginationAndFilter({
     required int limit,
     required int page,

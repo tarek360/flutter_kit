@@ -21,10 +21,9 @@ class RefreshTokenRepositoryImpl implements RefreshTokenRepository {
     final NetworkResponse<MessageOut<RefreshTokenResponseEntity>> response =
         await _network.request(
           request: NetworkRequest.get(endpoint: '/v1/user/auth/refresh-token'),
-          fromJson:
-              MessageOut(
-                dataFromJson: RefreshTokenResponseEntity.fromJson,
-              ).singleFromJson,
+          fromJson: MessageOut(
+            dataFromJson: RefreshTokenResponseEntity.fromJson,
+          ).singleFromJson,
         );
 
     return response.when(

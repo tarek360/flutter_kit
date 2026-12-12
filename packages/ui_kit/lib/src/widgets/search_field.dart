@@ -66,19 +66,18 @@ class _SearchFieldState extends State<SearchField> {
             vertical: 14,
             horizontal: 12,
           ),
-          suffixIcon:
-              _textEditingController.text.isNotEmpty
-                  ? IconButton(
-                    onPressed: () {
-                      _clearSearchResult();
-                      _textEditingController.clear();
-                    },
-                    icon: Icon(
-                      Icons.close,
-                      color: FrogTheme.of(context).colors.neutral20,
-                    ),
-                  )
-                  : null,
+          suffixIcon: _textEditingController.text.isNotEmpty
+              ? IconButton(
+                  onPressed: () {
+                    _clearSearchResult();
+                    _textEditingController.clear();
+                  },
+                  icon: Icon(
+                    Icons.close,
+                    color: FrogTheme.of(context).colors.neutral20,
+                  ),
+                )
+              : null,
           suffixIconConstraints: const BoxConstraints(
             minHeight: 5,
             minWidth: 5,

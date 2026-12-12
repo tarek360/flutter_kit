@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'model.dart';
@@ -9,133 +9,271 @@ part of 'model.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods',
-);
-
 /// @nodoc
 mixin _$LogoutResponse {
-  bool get success => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $LogoutResponseCopyWith<LogoutResponse> get copyWith =>
-      throw _privateConstructorUsedError;
+ bool get success;
+/// Create a copy of LogoutResponse
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$LogoutResponseCopyWith<LogoutResponse> get copyWith => _$LogoutResponseCopyWithImpl<LogoutResponse>(this as LogoutResponse, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as LogoutResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LogoutResponse&&(identical(other.success, _this.success) || other.success == _this.success));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as LogoutResponse;
+  return Object.hash(runtimeType,_this.success);
+}
+
+@override
+String toString() {
+  final _this = this as LogoutResponse;
+  return 'LogoutResponse(success: ${_this.success})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $LogoutResponseCopyWith<$Res> {
-  factory $LogoutResponseCopyWith(
-    LogoutResponse value,
-    $Res Function(LogoutResponse) then,
-  ) = _$LogoutResponseCopyWithImpl<$Res, LogoutResponse>;
-  @useResult
-  $Res call({bool success});
-}
+abstract mixin class $LogoutResponseCopyWith<$Res>  {
+  factory $LogoutResponseCopyWith(LogoutResponse value, $Res Function(LogoutResponse) _then) = _$LogoutResponseCopyWithImpl;
+@useResult
+$Res call({
+ bool success
+});
 
+
+
+
+}
 /// @nodoc
-class _$LogoutResponseCopyWithImpl<$Res, $Val extends LogoutResponse>
+class _$LogoutResponseCopyWithImpl<$Res>
     implements $LogoutResponseCopyWith<$Res> {
-  _$LogoutResponseCopyWithImpl(this._value, this._then);
+  _$LogoutResponseCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final LogoutResponse _self;
+  final $Res Function(LogoutResponse) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? success = null}) {
-    return _then(
-      _value.copyWith(
-            success:
-                null == success
-                    ? _value.success
-                    : success // ignore: cast_nullable_to_non_nullable
-                        as bool,
-          )
-          as $Val,
-    );
-  }
+/// Create a copy of LogoutResponse
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? success = null,}) {
+  return _then(LogoutResponse(
+success: null == success ? _self.success : success // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [LogoutResponse].
+extension LogoutResponsePatterns on LogoutResponse {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _LogoutResponse value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _LogoutResponse() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _LogoutResponse value)  $default,){
+final _that = this;
+switch (_that) {
+case _LogoutResponse():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _LogoutResponse value)?  $default,){
+final _that = this;
+switch (_that) {
+case _LogoutResponse() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( bool success)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _LogoutResponse() when $default != null:
+return $default(_that.success);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( bool success)  $default,) {final _that = this;
+switch (_that) {
+case _LogoutResponse():
+return $default(_that.success);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( bool success)?  $default,) {final _that = this;
+switch (_that) {
+case _LogoutResponse() when $default != null:
+return $default(_that.success);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$_LogoutResponseCopyWith<$Res>
-    implements $LogoutResponseCopyWith<$Res> {
-  factory _$$_LogoutResponseCopyWith(
-    _$_LogoutResponse value,
-    $Res Function(_$_LogoutResponse) then,
-  ) = __$$_LogoutResponseCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({bool success});
+
+
+class _LogoutResponse extends LogoutResponse {
+  const _LogoutResponse({required this.success}): super._();
+  
+
+@override final  bool success;
+
+/// Create a copy of LogoutResponse
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$LogoutResponseCopyWith<_LogoutResponse> get copyWith => __$LogoutResponseCopyWithImpl<_LogoutResponse>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LogoutResponse&&(identical(other.success, success) || other.success == success));
 }
 
-/// @nodoc
-class __$$_LogoutResponseCopyWithImpl<$Res>
-    extends _$LogoutResponseCopyWithImpl<$Res, _$_LogoutResponse>
-    implements _$$_LogoutResponseCopyWith<$Res> {
-  __$$_LogoutResponseCopyWithImpl(
-    _$_LogoutResponse _value,
-    $Res Function(_$_LogoutResponse) _then,
-  ) : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({Object? success = null}) {
-    return _then(
-      _$_LogoutResponse(
-        success:
-            null == success
-                ? _value.success
-                : success // ignore: cast_nullable_to_non_nullable
-                    as bool,
-      ),
-    );
-  }
+@override
+int get hashCode {
+    return Object.hash(runtimeType,success);
 }
 
-/// @nodoc
-
-class _$_LogoutResponse extends _LogoutResponse {
-  const _$_LogoutResponse({required this.success}) : super._();
-
-  @override
-  final bool success;
-
-  @override
-  String toString() {
+@override
+String toString() {
     return 'LogoutResponse(success: $success)';
-  }
-
-  @override
-  bool operator ==(dynamic other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$_LogoutResponse &&
-            (identical(other.success, success) || other.success == success));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, success);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$_LogoutResponseCopyWith<_$_LogoutResponse> get copyWith =>
-      __$$_LogoutResponseCopyWithImpl<_$_LogoutResponse>(this, _$identity);
 }
 
-abstract class _LogoutResponse extends LogoutResponse {
-  const factory _LogoutResponse({required final bool success}) =
-      _$_LogoutResponse;
-  const _LogoutResponse._() : super._();
 
-  @override
-  bool get success;
-  @override
-  @JsonKey(ignore: true)
-  _$$_LogoutResponseCopyWith<_$_LogoutResponse> get copyWith =>
-      throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class _$LogoutResponseCopyWith<$Res> implements $LogoutResponseCopyWith<$Res> {
+  factory _$LogoutResponseCopyWith(_LogoutResponse value, $Res Function(_LogoutResponse) _then) = __$LogoutResponseCopyWithImpl;
+@override @useResult
+$Res call({
+ bool success
+});
+
+
+
+
+}
+/// @nodoc
+class __$LogoutResponseCopyWithImpl<$Res>
+    implements _$LogoutResponseCopyWith<$Res> {
+  __$LogoutResponseCopyWithImpl(this._self, this._then);
+
+  final _LogoutResponse _self;
+  final $Res Function(_LogoutResponse) _then;
+
+/// Create a copy of LogoutResponse
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? success = null,}) {
+  return _then(_LogoutResponse(
+success: null == success ? _self.success : success // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
+}
+
+
+}
+
+// dart format on
