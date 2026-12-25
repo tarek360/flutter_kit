@@ -1,6 +1,6 @@
 name: ui_kit_interface
 description: App resources.
-version: 0.0.12
+version: 0.0.13
 publish_to: none
 
 environment:
@@ -14,7 +14,7 @@ dependencies:
   design_system:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.12
+      ref: 0.0.13
       path: packages/design_system
 
   webview_flutter: ^4.14.1
@@ -26,7 +26,7 @@ dev_dependencies:
   global_lints:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.12
+      ref: 0.0.13
       path: packages/global_lints
 
 flutter:

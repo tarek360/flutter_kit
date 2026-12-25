@@ -1,6 +1,6 @@
 name: user_auth
 description: user_auth.
-version: 0.0.12
+version: 0.0.13
 publish_to: none
 
 environment:
@@ -21,13 +21,13 @@ dependencies:
   ui_kit_interface:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.12
+      ref: 0.0.13
       path: packages/ui_kit_interface
 
   core:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.12
+      ref: 0.0.13
       path: packages/core
 
 dev_dependencies:
@@ -36,7 +36,7 @@ dev_dependencies:
   global_lints:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.12
+      ref: 0.0.13
       path: packages/global_lints
 
   build_runner: ^2.16.0

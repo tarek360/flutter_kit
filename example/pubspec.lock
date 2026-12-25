@@ -63,7 +63,7 @@ packages:
       path: "../packages/calendar_utils"
       relative: true
     source: path
-    version: "0.0.12"
+    version: "0.0.13"
   characters:
     dependency: transitive
     description:
@@ -110,7 +110,7 @@ packages:
       path: "../packages/core"
       relative: true
     source: path
-    version: "0.0.12"
+    version: "0.0.13"
   crypto:
     dependency: transitive
     description:
@@ -149,7 +149,7 @@ packages:
       path: "../packages/design_system"
       relative: true
     source: path
-    version: "0.0.12"
+    version: "0.0.13"
   device_info_plus:
     dependency: transitive
     description:
@@ -308,7 +308,7 @@ packages:
       path: "../packages/firebase_packages"
       relative: true
     source: path
-    version: "0.0.12"
+    version: "0.0.13"
   fixnum:
     dependency: transitive
     description:
@@ -495,7 +495,7 @@ packages:
       path: "../packages/global_lints"
       relative: true
     source: path
-    version: "0.0.12"
+    version: "0.0.13"
   google_identity_services_web:
     dependency: transitive
     description:
@@ -1092,7 +1092,7 @@ packages:
       path: "../packages/social_login"
       relative: true
     source: path
-    version: "0.0.12"
+    version: "0.0.13"
   source_span:
     dependency: transitive
     description:
@@ -1227,14 +1227,14 @@ packages:
       path: "../packages/ui_kit"
       relative: true
     source: path
-    version: "0.0.12"
+    version: "0.0.13"
   ui_kit_interface:
     dependency: "direct main"
     description:
       path: "../packages/ui_kit_interface"
       relative: true
     source: path
-    version: "0.0.12"
+    version: "0.0.13"
   url_launcher:
     dependency: transitive
     description:
@@ -1305,7 +1305,7 @@ packages:
       path: "../packages/user_auth"
       relative: true
     source: path
-    version: "0.0.12"
+    version: "0.0.13"
   uuid:
     dependency: transitive
     description:

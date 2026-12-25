@@ -18,9 +18,37 @@ class SocialLoginInfo {
 }
 
 class SocialLoginService {
-  SocialLoginService();
+  /// [googleServerClientId] is the web OAuth client ID. It is required on
+  /// Android, and becomes the audience of the Google ID token.
+  /// [googleClientId] is the iOS OAuth client ID. It can be omitted when
+  /// `GIDClientID` is set in Info.plist.
+  SocialLoginService({this.googleClientId, this.googleServerClientId});
+
+  final String? googleClientId;
+  final String? googleServerClientId;
 
   final _googleSignIn = GoogleSignIn.instance;
+
+  // Static because GoogleSignIn.instance is a singleton that must be
+  // initialized only once, even if several services are created.
+  static Future<void>? _googleInitialization;
+
+  Future<void> _ensureGoogleInitialized() {
+    return _googleInitialization ??= _initializeGoogle();
+  }
+
+  Future<void> _initializeGoogle() async {
+    try {
+      await _googleSignIn.initialize(
+        clientId: googleClientId,
+        serverClientId: googleServerClientId,
+      );
+    } catch (_) {
+      // Let the next sign-in or sign-out retry.
+      _googleInitialization = null;
+      rethrow;
+    }
+  }
 
   Future<SocialLoginInfo?> signInWithSocial(SocialLoginType type) async {
     try {
@@ -38,6 +66,7 @@ class SocialLoginService {
 
   Future<void> signOut() async {
     try {
+      await _ensureGoogleInitialized();
       await _googleSignIn.signOut();
     } catch (e) {
       Logger.e('Google Sign-out error: $e');
@@ -46,6 +75,8 @@ class SocialLoginService {
 
   Future<SocialLoginInfo?> _signInWithGoogle() async {
     try {
+      await _ensureGoogleInitialized();
+
       GoogleSignInAccount? account =
           await (_googleSignIn.attemptLightweightAuthentication() ??
               Future.value());
