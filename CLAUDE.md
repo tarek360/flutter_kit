@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-This is a Flutter monorepo of reusable packages consumed via git dependencies. All packages live under `packages/` and are versioned together (currently `0.0.12` in every `pubspec.yaml`). The `example/` app exercises all packages together.
+This is a Flutter monorepo of reusable packages consumed via git dependencies. All packages live under `packages/` and are versioned together (currently `0.0.13` in every `pubspec.yaml`). The `example/` app exercises all packages together.
 
 ## Common Commands
 

@@ -1,6 +1,6 @@
 name: core
 description: App resources.
-version: 0.0.12
+version: 0.0.13
 publish_to: none
 
 environment:
@@ -37,7 +37,7 @@ dev_dependencies:
   global_lints:
     git:
       url: https://github.com/tarek360/flutter_kit.git
-      ref: 0.0.12
+      ref: 0.0.13
       path: packages/global_lints
 
   build_runner: ^2.16.0
